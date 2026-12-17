@@ -1,0 +1,19 @@
+﻿name: Bug report
+description: Report a reproducible defect or unexpected behavior
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Commands, inputs, or environment details.
+    validations:
+      required: true
