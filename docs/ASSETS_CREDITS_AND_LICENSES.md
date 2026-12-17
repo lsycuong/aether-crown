@@ -1,6 +1,6 @@
 # AETHER CROWN — Assets, Fonts, Audio & Third-Party Licenses
 
-> **Cleanroom IP Ledger (`SYS_10` & `MIGRATION_BLUEPRINT §5`)**: 100% tài sản hình ảnh, font chữ (`SIL OFL 1.1`), âm thanh (`CC0`), localization (`ac_*.json`) và dữ liệu của **AETHER CROWN** đều được tạo mới hoặc lấy từ nguồn thương mại hợp pháp (`SIL OFL 1.1` / `CC0` / `CC-BY 4.0` / `MIT`). Toàn bộ tài sản kế thừa từ giai đoạn dựng khung ban đầu đã bị xóa sạch hoàn toàn khỏi dự án và bản phân phối.
+> **Cleanroom IP Ledger**: All visual assets, typography (`SIL OFL 1.1`), audio (`CC0 1.0`), localization packs (`ac_*.json`), and game data in **AETHER CROWN** are original creations or sourced under permissive commercial-compatible licenses (`SIL OFL 1.1` / `CC0 1.0` / `MIT`). Legacy scaffolding assets from early prototyping have been completely removed from the repository and distribution builds.
 
 ---
 
@@ -39,7 +39,7 @@
 
 ## 3. Cleanroom Audio Ledger (`CC0` — Normalized `44.1 kHz` Ogg Vorbis)
 
-> Toàn bộ 42 SFX (`-14 LUFS`) và 10 Music Tracks across 5 Dynamic Buckets (`-16 LUFS`) được tổng hợp sạch 100% cho **AETHER CROWN** thông qua `tools/AcAudioGen` + `ffmpeg loudnorm`, phát hành theo chuẩn **CC0 1.0 Universal** (`In-Game Credits Required: No`).
+> All 78 SFX (`-14 LUFS`) and 11 Music Tracks across dynamic game-state buckets (`-16 LUFS`) are procedurally synthesized for **AETHER CROWN** via `tools/AcAudioGen` + `ffmpeg loudnorm` and dedicated under **CC0 1.0 Universal** (`In-Game Credits Required: No`).
 
 | File Path | Original Name & Source | Author | License | In-Game Credits Required? |
 |---|---|---|---|---|

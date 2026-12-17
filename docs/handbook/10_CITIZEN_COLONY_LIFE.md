@@ -18,11 +18,6 @@
 - `src/Rendering/ColonyAndCitizenRenderer.cs` + `ColonyAndCitizenRenderer.Rig.cs` + `shaders/ac_colony_instanced.gdshader`
 - Asset `SYS_10`: `game_data/assets/realm_pack/` (render toàn bộ nhân vật/dân/tướng 100% qua KPAH `UnifiedYSortRenderer`), `game_data/assets/settlements/settlement_atlas.png`, `game_data/assets/rig_parts/vehicle_parts_atlas.png` (Convoy/Khí tài), `dynamic_fx_atlas.png` (`loadLegacyPropAtlas: false` khi `UnifiedYSortRenderer.IsActive` tránh nạp `living_resources_atlas.png`).
 
-## Điểm tham chiếu thiết kế (`READ-ONLY`)
-- `OpenWorldRtsDesign/phases/PHASE_02_VILLAGES_CITADELS_AND_LOGISTICS.md`
-- `OpenWorldRtsDesign/phases/PHASE_24_CITIZEN_LIFE_FARMING_FESTIVALS_AND_DYNASTY.md`
-- `F:\xampp\htdocs_bolac\source\src\modern\systems\StateSystem.js` (pattern `prevTaskState`, nhu cầu tự phục hồi, kết đôi tặng hoa vào lều sinh con)
-
 ---
 
 ## 1. Tổng quan Kiến trúc Colony & Hybrid Citizen Sim (`0-alloc` 30Hz)

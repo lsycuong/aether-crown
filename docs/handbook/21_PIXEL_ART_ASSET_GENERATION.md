@@ -2,7 +2,7 @@
 
 > **Phong cách chuẩn của game**: **Low-Res 16-bit Top-Down RPG Pixel Art (Classic SNES / GBA Sprite Style)** — khớp 100% ảnh mẫu in-game (`tools/asset_pipeline/style_ref/game_style_ref.jpg` & `realm_pack/world/objects/1.png`).
 > **Đặc trưng cốt lõi**: Hạt pixel to rõ, ít chi tiết thừa, viền đen mảnh sắc `1px`, tỷ lệ lùn mập (`chibi/squat`), góc nhìn dốc từ trên xuống thẳng mặt tiền (`steep top-down 3/4`), bảng màu giới hạn tươi sáng (`vibrant`), **không vẽ vũng bóng đen bầu dục to dưới đáy nhà**.
-> **Liên kết chéo**: [SYS_10_ASSET_PIPELINE_PIXEL_ART_AND_AUDIO.md](file:///E:/Download/Rusted.Warfare.RTS/OpenWorldRtsDesign/02_world_and_systems/SYS_10_ASSET_PIPELINE_PIXEL_ART_AND_AUDIO.md) · Scripts tại `tools/asset_pipeline/`.
+> **Liên kết chéo**: Scripts xử lý và sinh asset tại `tools/asset_pipeline/`.
 
 ---
 

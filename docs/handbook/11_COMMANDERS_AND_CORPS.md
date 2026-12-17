@@ -13,10 +13,6 @@
 - `src/UI/Hud/AetherInGameHud.RoyalCourtDrawer.cs` + `.TopBar.cs` (`Corps Dock C1..C4`) + `.SelectionBar.cs` (`Q/W/E`, `Shift+G`)
 - Asset `SYS_10`: `game_data/assets/commanders/commander_chibi_atlas.png` (`768x320`, `12x5 @ 64px`) + `commander_chibi_manifest.json`
 
-## Điểm tham chiếu thiết kế (`READ-ONLY`)
-- `OpenWorldRtsDesign/phases/PHASE_03_COMMANDERS_GOVERNORS_AND_ARMY.md`
-- `OpenWorldRtsDesign/phases/PHASE_23_OFFICER_ACADEMY_VETERANCY_AND_WAR_EXPEDITIONS.md`
-
 ---
 
 ## 1. Tổng quan Kiến trúc Hệ Tướng & Giao Quyền (`0-alloc` 30Hz)

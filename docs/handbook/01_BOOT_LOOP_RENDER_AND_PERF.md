@@ -132,11 +132,11 @@
 
 ---
 
-## 6. Đối chiếu Game Gốc & Khác biệt Kiến trúc
+## 6. Kiến trúc Module & Khác biệt Kỹ thuật
 
-| Thành phần Clone | Tham chiếu Gốc (`ReferenceArchive`) | Điểm giống & khác biệt kiến trúc |
+| Thành phần | Thiết kế Cũ / Mô hình Truyền thống | Kiến trúc Aether Crown Hiện tại |
 |---|---|---|
-| VFS & `.ACPACK` (`RwAssetVfs`, `AcPackReader`) | Đọc asset trực tiếp (`gameFramework.g`) | Clone tách rõ read-only `.ACPACK` AES-256-GCM với dữ liệu ghi được ở `AcUserPaths` (đã loại bỏ hệ thống mod) |
+| VFS & `.ACPACK` (`RwAssetVfs`, `AcPackReader`) | Đọc asset trực tiếp | Tách rõ read-only `.ACPACK` AES-256-GCM với dữ liệu ghi được ở `AcUserPaths` |
 | Team Color Shaders (`rw_unit_instanced.gdshader`) | `assets/shaders/pureGreenTeamColor.frag`, `hueShiftTeamColor.frag`, `hueAddTeamColor.frag` | Giữ nguyên 1:1 công thức RGB/lightness/greenness/hueness (`threshold=0.04`, `15/256`); gộp vào 1 uber-shader + `Texture2DArray` multi-page (`32x32` @ `128px` & `16x16` @ `256px`) |
 | Render Pipeline (`RwUnitBatchRenderer*`) | Vẽ 2D tuần tự qua Java `y` / `e` (`gameFramework.d`) | Clone chuyển sang GPU MultiMesh Instancing (`Parallel.For` + `SpatialHashGrid` cull + nội suy `PrevPos -> Pos` 60–144+ FPS ở 50,000 quân) + `rw_overlay_instanced.gdshader` cho HP/Selection |
 | Camera (`RwCamera.cs`) | `gameFramework.l`, `game.i`, `gameFramework.f.g` | Khớp zoom bám con trỏ chuột, min-zoom theo kích thước map, `Home`/`Space`/`+/-`, `SettingsEngine` scroll speeds; thêm guard tọa độ chuột Windows & focus UI |
