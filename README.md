@@ -70,4 +70,4 @@ $env:AI_API_KEY = "your-api-key"
 - [System Architecture](docs/ARCHITECTURE.md)
 - [Assets, Fonts & Audio Ledger](docs/ASSETS_CREDITS_AND_LICENSES.md)
 - [Third-Party Notices](THIRD_PARTY_NOTICES.txt)
-- Source code is licensed under the [MIT License](LICENSE).
+- Source-available for viewing and evaluation only. Modification, redistribution, or commercial use requires prior written permission from [Le Sy Cuong](mailto:lesycuong0167@gmail.com) — see [LICENSE](LICENSE).
