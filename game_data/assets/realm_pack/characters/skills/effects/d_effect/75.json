@@ -1,0 +1,67 @@
+{
+  "id": "75",
+  "format": "DataSkillEff",
+  "imageFile": "skills/effects/d_effect/75.png",
+  "imageWidth": 105,
+  "imageHeight": 15,
+  "smallImages": [
+    {
+      "id": 0,
+      "x": 16,
+      "y": 0,
+      "w": 80,
+      "h": 14
+    },
+    {
+      "id": 1,
+      "x": 0,
+      "y": 0,
+      "w": 16,
+      "h": 15
+    },
+    {
+      "id": 2,
+      "x": 96,
+      "y": 0,
+      "w": 9,
+      "h": 7
+    }
+  ],
+  "frames": [
+    [
+      {
+        "dx": -43,
+        "dy": -53,
+        "smallId": 0,
+        "flip": 0,
+        "onTop": 0
+      },
+      {
+        "dx": -1,
+        "dy": -68,
+        "smallId": 1,
+        "flip": 0,
+        "onTop": 0
+      },
+      {
+        "dx": -19,
+        "dy": -68,
+        "smallId": 1,
+        "flip": 1,
+        "onTop": 0
+      },
+      {
+        "dx": -6,
+        "dy": -63,
+        "smallId": 2,
+        "flip": 0,
+        "onTop": 0
+      }
+    ]
+  ],
+  "sequence": [
+    0
+  ],
+  "indexStartSkill": 0,
+  "frameChar": []
+}

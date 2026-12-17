@@ -1,0 +1,192 @@
+{
+  "id": "45",
+  "format": "DataSkillEff",
+  "imageFile": "skills/effects/d_effect/45.png",
+  "imageWidth": 12,
+  "imageHeight": 28,
+  "smallImages": [
+    {
+      "id": 0,
+      "x": 0,
+      "y": 10,
+      "w": 11,
+      "h": 9
+    },
+    {
+      "id": 1,
+      "x": 0,
+      "y": 19,
+      "w": 11,
+      "h": 9
+    },
+    {
+      "id": 2,
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 10
+    }
+  ],
+  "frames": [
+    [
+      {
+        "dx": -4,
+        "dy": -28,
+        "smallId": 0,
+        "flip": 0,
+        "onTop": 0
+      },
+      {
+        "dx": 6,
+        "dy": -39,
+        "smallId": 1,
+        "flip": 1,
+        "onTop": 0
+      },
+      {
+        "dx": -13,
+        "dy": -39,
+        "smallId": 2,
+        "flip": 1,
+        "onTop": 0
+      }
+    ],
+    [
+      {
+        "dx": -15,
+        "dy": -39,
+        "smallId": 1,
+        "flip": 1,
+        "onTop": 0
+      },
+      {
+        "dx": -1,
+        "dy": -30,
+        "smallId": 1,
+        "flip": 0,
+        "onTop": 0
+      },
+      {
+        "dx": 3,
+        "dy": -40,
+        "smallId": 0,
+        "flip": 1,
+        "onTop": 0
+      }
+    ],
+    [
+      {
+        "dx": -16,
+        "dy": -35,
+        "smallId": 0,
+        "flip": 1,
+        "onTop": 0
+      },
+      {
+        "dx": -1,
+        "dy": -42,
+        "smallId": 1,
+        "flip": 1,
+        "onTop": 0
+      },
+      {
+        "dx": 1,
+        "dy": -30,
+        "smallId": 0,
+        "flip": 0,
+        "onTop": 0
+      }
+    ],
+    [
+      {
+        "dx": 6,
+        "dy": -32,
+        "smallId": 1,
+        "flip": 0,
+        "onTop": 0
+      },
+      {
+        "dx": -15,
+        "dy": -32,
+        "smallId": 2,
+        "flip": 0,
+        "onTop": 0
+      },
+      {
+        "dx": -5,
+        "dy": -40,
+        "smallId": 0,
+        "flip": 1,
+        "onTop": 0
+      }
+    ],
+    [
+      {
+        "dx": -10,
+        "dy": -40,
+        "smallId": 1,
+        "flip": 1,
+        "onTop": 0
+      },
+      {
+        "dx": 7,
+        "dy": -34,
+        "smallId": 2,
+        "flip": 1,
+        "onTop": 0
+      },
+      {
+        "dx": -11,
+        "dy": -28,
+        "smallId": 0,
+        "flip": 0,
+        "onTop": 0
+      }
+    ],
+    [
+      {
+        "dx": -7,
+        "dy": -28,
+        "smallId": 2,
+        "flip": 0,
+        "onTop": 0
+      },
+      {
+        "dx": 7,
+        "dy": -36,
+        "smallId": 0,
+        "flip": 1,
+        "onTop": 0
+      },
+      {
+        "dx": -11,
+        "dy": -39,
+        "smallId": 0,
+        "flip": 1,
+        "onTop": 0
+      }
+    ]
+  ],
+  "sequence": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5
+  ],
+  "indexStartSkill": 0,
+  "frameChar": []
+}

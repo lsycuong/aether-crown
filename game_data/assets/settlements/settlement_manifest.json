@@ -1,0 +1,71 @@
+﻿{
+    "cellSize":  96,
+    "cols":  4,
+    "rows":  4,
+    "cells":  {
+                  "SettlementT1":  {
+                                       "col":  0,
+                                       "row":  0
+                                   },
+                  "SettlementT2":  {
+                                       "col":  1,
+                                       "row":  0
+                                   },
+                  "SettlementT3":  {
+                                       "col":  2,
+                                       "row":  0
+                                   },
+                  "ConvoyCart":  {
+                                     "col":  3,
+                                     "row":  0
+                                 },
+                  "FarmSpring":  {
+                                     "col":  0,
+                                     "row":  1
+                                 },
+                  "FarmSummer":  {
+                                     "col":  1,
+                                     "row":  1
+                                 },
+                  "FarmAutumn":  {
+                                     "col":  2,
+                                     "row":  1
+                                 },
+                  "FarmWinter":  {
+                                     "col":  3,
+                                     "row":  1
+                                 },
+                  "TentIdle":  {
+                                   "col":  0,
+                                   "row":  2
+                               },
+                  "TentHeart":  {
+                                    "col":  1,
+                                    "row":  2
+                                },
+                  "Kitchen":  {
+                                  "col":  2,
+                                  "row":  2
+                              },
+                  "DanceFloor":  {
+                                     "col":  3,
+                                     "row":  2
+                                 },
+                  "HospitalSanctum":  {
+                                          "col":  0,
+                                          "row":  3
+                                      },
+                  "Cemetery":  {
+                                   "col":  1,
+                                   "row":  3
+                               },
+                  "FlowerBushFull":  {
+                                         "col":  2,
+                                         "row":  3
+                                     },
+                  "FlowerBushPicked":  {
+                                           "col":  3,
+                                           "row":  3
+                                       }
+              }
+}

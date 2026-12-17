@@ -1,0 +1,20 @@
+AETHER CROWN — THIRD-PARTY NOTICES
+===================================
+
+1. Godot Engine (v4.7.2 .NET / Mono)
+   License: MIT License (https://godotengine.org/license)
+   Copyright (c) 2014-present Godot Engine contributors.
+   Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+
+2. .NET 8 Runtime & Standard Libraries
+   License: MIT License (https://github.com/dotnet/runtime/blob/main/LICENSE.TXT)
+   Copyright (c) .NET Foundation and Contributors.
+
+3. Typography (SIL Open Font License 1.1)
+   - Lora (Bold) — Google Fonts / Cyreal (game_data/assets/fonts/aether_crown/Lora-OFL.txt)
+   - Be Vietnam Pro (Regular, Bold) — Google Fonts / Gabriel Lam, Tony Le (game_data/assets/fonts/aether_crown/BeVietnamPro-OFL.txt)
+   - Silkscreen (Bold) — Google Fonts / Jason Kottke (game_data/assets/fonts/aether_crown/Silkscreen-OFL.txt)
+
+4. Audio Assets (CC0 1.0 Universal)
+   - All 78 SFX (.ogg, -14 LUFS) and 11 Music Tracks (.ogg, -16 LUFS) under game_data/assets/audio/
+     are original procedural compositions created for AETHER CROWN and dedicated to the public domain (CC0 1.0).

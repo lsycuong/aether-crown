@@ -1,0 +1,7008 @@
+[
+  {
+    "id": -104,
+    "name": "Serena",
+    "idImg": 49,
+    "npcType": 41,
+    "spriteFile": "npc_49.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 48,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Hnm...",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [
+      "Về Làng sói trắng",
+      "Vượt Làng phủ sương"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "135_1",
+        "x": 720,
+        "y": 336,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "langphusuong/125_1",
+        "x": 768,
+        "y": 264,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "langphusuong/127_1",
+        "x": 692,
+        "y": 868,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "langphusuong/129_1",
+        "x": 354,
+        "y": 228,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "langphusuong/132_1",
+        "x": 264,
+        "y": 168,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "langphusuong/135_6",
+        "x": 720,
+        "y": 336,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -103,
+    "name": "Roy",
+    "idImg": 51,
+    "npcType": 43,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Chỉ có 1 thanh kiếm tốt mới xứng đáng với 1 anh hùng và chỉ có anh hùng thực sự mới xứng đáng với vũ khí của ta.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "135_1",
+        "x": 672,
+        "y": 96,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "langphusuong/135_4",
+        "x": 672,
+        "y": 96,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -102,
+    "name": "Titus",
+    "idImg": 54,
+    "npcType": 46,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Ai cũng có những món đồ quý cần cất giữ. Và ta ở đây để giúp họ giữ chúng.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "135_1",
+        "x": 408,
+        "y": 180,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "langphusuong/135_5",
+        "x": 408,
+        "y": 180,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -101,
+    "name": "Maximus",
+    "idImg": 52,
+    "npcType": 44,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Tất nhiên giáp ở chỗ của ta là số 1 rồi.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "135_1",
+        "x": 720,
+        "y": 192,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "langphusuong/135_3",
+        "x": 720,
+        "y": 192,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -100,
+    "name": "Beatrix",
+    "idImg": 53,
+    "npcType": 45,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Máu và năng lượng chưa bao giờ là thừa cả. Hãy nhớ điều đó.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "135_1",
+        "x": 504,
+        "y": 96,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "langphusuong/135_2",
+        "x": 504,
+        "y": 96,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -99,
+    "name": "Amanda",
+    "idImg": 50,
+    "npcType": 42,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Chào hiệp sĩ trẻ.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [
+      "Mua bán",
+      "Mở ly",
+      "Thuế",
+      "Nhận quà chiến trường",
+      "Đóng"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "135_1",
+        "x": 528,
+        "y": 276,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "langphusuong/135_1",
+        "x": 528,
+        "y": 276,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -98,
+    "name": "Cây bí ngô",
+    "idImg": -1,
+    "npcType": -1,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 708,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 708,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -97,
+    "name": "Quả bí ngô",
+    "idImg": -1,
+    "npcType": -1,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 552,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 552,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -96,
+    "name": "Cây lồng đèn",
+    "idImg": -1,
+    "npcType": 36,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 1,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0
+        ],
+        "interact": [
+          0
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "93_2",
+        "x": 642,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -95,
+    "name": "Cây lồng đèn",
+    "idImg": -1,
+    "npcType": -1,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "old/67_3",
+        "x": 480,
+        "y": 264,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -94,
+    "name": "Cây lồng đèn",
+    "idImg": -1,
+    "npcType": -1,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 696,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 696,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -93,
+    "name": "Cây lồng đèn",
+    "idImg": -1,
+    "npcType": -1,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "33_2",
+        "x": 768,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/33_1",
+        "x": 768,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -90,
+    "name": "Miss Keva",
+    "idImg": 49,
+    "npcType": 41,
+    "spriteFile": "npc_49.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 48,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Xin chào, gặp ta có chuyện gì thế ?.\bMuốn cho ta cái gì à hahaha ",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [
+      "Shop",
+      "Khu Phủ Sương Up",
+      "Map Boss",
+      "Quay Về Làng Phủ Sương",
+      "Về Làng"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "135_2",
+        "x": 144,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -89,
+    "name": "Cây lì xì",
+    "idImg": -1,
+    "npcType": -1,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Chúc mừng năm mới.\bKính chúc Hiệp sĩ và gia đình 1 năm mới an khang thịnh vượng, phát tài phát lộc.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 288,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 288,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 288,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -86,
+    "name": "Mr Master",
+    "idImg": 48,
+    "npcType": 39,
+    "spriteFile": "npc_48.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 22,
+      "frameHeight": 36,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Xin chào, rất vui khi gặp bạn.\bTa sẽ giúp bạn thu nhận đệ tử, muốn thu nhận đệ tử hãy dẫn nó đến gặp ta",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "11_3",
+        "x": 1032,
+        "y": 552,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "24_1",
+        "x": 192,
+        "y": 936,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "72_2",
+        "x": 432,
+        "y": 120,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "96_2",
+        "x": 360,
+        "y": 408,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -85,
+    "name": "Mr Edgar",
+    "idImg": 35,
+    "npcType": 27,
+    "spriteFile": "npc_35.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 25,
+      "frameHeight": 44,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Hân hạnh phục vụ quý khách",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [
+      "Báo Thù",
+      "Thông tin"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "135_2",
+        "x": 480,
+        "y": 816,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "3_2",
+        "x": 480,
+        "y": 816,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -83,
+    "name": "Đèn kéo quân",
+    "idImg": -1,
+    "npcType": -1,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 528,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "93_2",
+        "x": 504,
+        "y": 480,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 528,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/67_3",
+        "x": 312,
+        "y": 384,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -82,
+    "name": "Miss Anwen",
+    "idImg": 45,
+    "npcType": 37,
+    "spriteFile": "npc_45.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 22,
+      "frameHeight": 39,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [
+      "Rời khỏi đây",
+      "Xem BXH Lôi đài"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "102_1",
+        "x": 48,
+        "y": 240,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "88_2",
+        "x": 792,
+        "y": 360,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "89_2",
+        "x": 432,
+        "y": 192,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "90_2",
+        "x": 432,
+        "y": 408,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "91_2",
+        "x": 360,
+        "y": 624,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -81,
+    "name": "Mrs Oda",
+    "idImg": 44,
+    "npcType": 36,
+    "spriteFile": "npc_44.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 22,
+      "frameHeight": 39,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Chào hiệp sĩ.\bTa chuyên gia tách các loại đồ, muốn tách đồ gì thì cứ gặp ta.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [
+      "Nửa sự thật không còn là sự thật\nVà tình yêu không một nửa bao giờ..."
+    ],
+    "menuOptions": [
+      "Đăng Ký Lôi Đài",
+      "Vào Lôi Đài",
+      "Xem Lôi Đài",
+      "Xem Điểm lôi Đài",
+      "Nhận Quà Lôi Đài",
+      "Hướng Dẫn",
+      "Tháo Ngọc Khảm",
+      "Luyện Đệ Tử",
+      "Hủy Đệ Tử",
+      "Top Dame Boss"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2",
+        "x": 768,
+        "y": 216,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 768,
+        "y": 216,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 768,
+        "y": 216,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 768,
+        "y": 216,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "67_3",
+        "x": 312,
+        "y": 216,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "93_2",
+        "x": 480,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 768,
+        "y": 216,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 768,
+        "y": 216,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 768,
+        "y": 216,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 768,
+        "y": 216,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 768,
+        "y": 216,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/67_3",
+        "x": 312,
+        "y": 216,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -80,
+    "name": "Lính canh",
+    "idImg": 10,
+    "npcType": 4,
+    "spriteFile": "npc_10.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 44,
+      "frameHeight": 47,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Đây là nơi nguy hiểm nếu ngươi muốn sống thì tốt nhất là không nên vào.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "79_1",
+        "x": 168,
+        "y": 792,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -79,
+    "name": "Benjamin",
+    "idImg": 14,
+    "npcType": 10,
+    "spriteFile": "npc_14.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 22,
+      "frameHeight": 36,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Anh hùng không chỉ đơn giản là đánh bại được nhiều người hãy nhớ lấy điều đó. ",
+    "chatHint": "Bang Hội",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "70_2",
+        "x": 24,
+        "y": 576,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -78,
+    "name": "Lính canh",
+    "idImg": 18,
+    "npcType": 14,
+    "spriteFile": "npc_18.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 42,
+      "frameHeight": 42,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Nếu rãnh không có gì làm thì đứng im đó, ta đang bận.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [
+      "Chuyển sinh 1(chỉ được 1 lần)",
+      "Chuyển sinh 2(toàn bộ tiềm năng về 50 điểm)",
+      "Xem số lần chuyển sinh",
+      "Game bịp",
+      "Rửa tội",
+      "Nâng mề đay bằng coin(Tỷ lệ 100%)",
+      "Nâng cánh vip bằng coin(Tỷ lệ 100%)",
+      "Nâng vũ khí vip bằng coin(Tỷ lệ 100%)",
+      "Nâng thẻ kim cương vip bằng coin(Tỷ lệ 100%)",
+      "Map nhận đồ buôn(Vách đá treo leo)",
+      "Map nhận đồ cướp(Vách đá treo leo)",
+      "Map nhận đá quý(Cổng địa ngục khu 8)",
+      "Hướng dẫn đi buôn"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "67_3",
+        "x": 384,
+        "y": 96,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "old/67_3",
+        "x": 384,
+        "y": 96,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -77,
+    "name": "Alisama",
+    "idImg": 13,
+    "npcType": 9,
+    "spriteFile": "npc_13.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 22,
+      "frameHeight": 39,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Ngươi cần trang bị để chiến đấu à, ngươi tìm đúng người rồi đấy.",
+    "chatHint": "Mua bán",
+    "autoChats": [],
+    "menuOptions": [
+      "Chiến Binh",
+      "Sát Thủ",
+      "Pháp Sư",
+      "Xạ Thủ"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "67_2",
+        "x": 696,
+        "y": 240,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/67_2",
+        "x": 696,
+        "y": 240,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -76,
+    "name": "Zulu",
+    "idImg": 6,
+    "npcType": 6,
+    "spriteFile": "npc_6.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 26,
+      "frameHeight": 43,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Đừng nghĩ ta chỉ là một người phu xe, ta còn là một người dẫn đường cho bạn đấy.",
+    "chatHint": "Mua bán",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "70_2",
+        "x": 312,
+        "y": 384,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -75,
+    "name": "Blackeye",
+    "idImg": 15,
+    "npcType": 11,
+    "spriteFile": "npc_15.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 36,
+      "frameHeight": 41,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Không có thứ vũ khí nào là vô địch chỉ có người sử dụng nó mới thực sự là nhà vô địch thôi.",
+    "chatHint": "Mua bán",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "70_2",
+        "x": 576,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -74,
+    "name": "Lisa",
+    "idImg": 1,
+    "npcType": 1,
+    "spriteFile": "npc_1.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 22,
+      "frameHeight": 39,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Máu và năng lượng chưa bao giờ là thừa cả. Hãy nhớ điều đó.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "70_2",
+        "x": 360,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -73,
+    "name": "Lính canh",
+    "idImg": 18,
+    "npcType": 14,
+    "spriteFile": "npc_18.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 42,
+      "frameHeight": 42,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Nếu rãnh không có gì làm thì đứng im đó, ta đang bận.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "67_3",
+        "x": 72,
+        "y": 288,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "old/67_3",
+        "x": 72,
+        "y": 288,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -72,
+    "name": "Miss Sophia",
+    "idImg": 42,
+    "npcType": 34,
+    "spriteFile": "npc_42.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 35,
+      "frameHeight": 41,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Chào hiệp sĩ trẻ.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "67_3",
+        "x": 240,
+        "y": 480,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "old/67_3",
+        "x": 240,
+        "y": 480,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -71,
+    "name": "Mr Haku",
+    "idImg": 33,
+    "npcType": 25,
+    "spriteFile": "npc_33.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 35,
+      "frameHeight": 46,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Muốn đi đâu thì mau lên, thuyền ta sắp nhổ neo rồi. Phí vận chuyển là 500 vàng",
+    "chatHint": "Đồng ý",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "67_3",
+        "x": 408,
+        "y": 504,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "old/67_3",
+        "x": 408,
+        "y": 504,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -69,
+    "name": "Miss Sophia",
+    "idImg": 42,
+    "npcType": 34,
+    "spriteFile": "npc_42.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 35,
+      "frameHeight": 41,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Chào hiệp sĩ trẻ.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [
+      "Em là sóng nhưng xin đừng như sóng\nDội vào bờ xin chớ ngược ra khơi."
+    ],
+    "menuOptions": [
+      "Đổi hộp đồ chơi",
+      "Hướng dẫn",
+      "Đăng ký nấu kẹo",
+      "Bỏ nguyên liệu vào nồi kẹo",
+      "Lấy kẹo đã nấu",
+      "Đổi túi kẹo",
+      "Đổi trứng phượng hoàng băng",
+      "Đổi trứng yêu tinh",
+      "Đổi giày băng giá",
+      "Đổi mặt nạ băng giá",
+      "Đổi kẹo gậy",
+      "Đổi gậy tuyết",
+      "Đổi xe trượt tuyết",
+      "Đổi trứng khỉ nâu"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2",
+        "x": 336,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 336,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 336,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 336,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "93_2",
+        "x": 720,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 336,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 336,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 336,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 336,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 336,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -66,
+    "name": "Cây nêu",
+    "idImg": -1,
+    "npcType": -1,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Chúc mừng năm mới.\bKính chúc Hiệp sĩ và gia đình 1 năm mới an khang thịnh vượng, phát tài phát lộc.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [
+      "Hoa tuyết",
+      "Ngôi sao",
+      "Quả châu",
+      "Thiệp",
+      "Top trang trí cây thông"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 576,
+        "y": 216,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 402,
+        "y": 264,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 576,
+        "y": 216,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 576,
+        "y": 216,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -65,
+    "name": "Hoa đào",
+    "idImg": -1,
+    "npcType": -1,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Chúc mừng năm mới.\bKính chúc Hiệp sĩ và gia đình 1 năm mới an khang thịnh vượng, phát tài phát lộc.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 648,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 648,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 648,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -64,
+    "name": "Hoa mai",
+    "idImg": -1,
+    "npcType": -1,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Chúc mừng năm mới.\bKính chúc Hiệp sĩ và gia đình 1 năm mới an khang thịnh vượng, phát tài phát lộc.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 408,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 408,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 408,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -63,
+    "name": "Ông đồ",
+    "idImg": 39,
+    "npcType": 31,
+    "spriteFile": "npc_39.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 39,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Chúc mừng năm mới.\bKính chúc Hiệp sĩ và gia đình 1 năm mới an khang thịnh vượng, phát tài phát lộc.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 552,
+        "y": 432,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 552,
+        "y": 432,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 552,
+        "y": 432,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -62,
+    "name": "Nồi bánh",
+    "idImg": -1,
+    "npcType": -1,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Chúc mừng năm mới.\bKính chúc Hiệp sĩ và gia đình 1 năm mới an khang thịnh vượng, phát tài phát lộc.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [
+      "Tăng tốc nấu",
+      "Hướng dẫn",
+      "Thông tin",
+      "Top Nguyên Liệu"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 528,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 456,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 528,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 528,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -59,
+    "name": "Mr Frank",
+    "idImg": 36,
+    "npcType": 28,
+    "spriteFile": "npc_36.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 24,
+      "frameHeight": 44,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Có muốn thử 1 lần làm cướp không nào. Cảm giác thú vị đấy nhá",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [
+      "Mua Bò Vàng",
+      "Gặp Trùm Buôn",
+      "Gặp Trùm Cướp",
+      "Cổng Địa Ngục",
+      "Hướng dẫn cướp"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "17_2",
+        "x": 504,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -58,
+    "name": "Graham",
+    "idImg": 35,
+    "npcType": 27,
+    "spriteFile": "npc_35.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 25,
+      "frameHeight": 44,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Mua hàng giá cao, mại dô mại dô",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [
+      "Mua Bò Vàng",
+      "Gặp Trùm Buôn",
+      "Gặp Trùm Cướp",
+      "Cổng Địa Ngục",
+      "Hướng dẫn buôn"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "8_2",
+        "x": 144,
+        "y": 816,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -55,
+    "name": "Đá dịch chuyển",
+    "idImg": 21,
+    "npcType": 8,
+    "spriteFile": "npc_21.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 4,
+      "frameWidth": 24,
+      "frameHeight": 48,
+      "sequences": {
+        "idle": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "interact": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [
+      "Làng Sói Trắng",
+      "Thành Phố Kho Báu",
+      "Thành Phố Cảng",
+      "Thị Trấn Mùa Đông",
+      "Khu Mua Bán",
+      "Hang Lửa",
+      "Rừng Ảo Giác",
+      "Thung Lũng Kỳ Bí",
+      "Hồ Kí Ức",
+      "Bờ Biển",
+      "Vực Đá",
+      "Rặng Đá Ngầm",
+      "Đầm Lầy",
+      "Đền Cổ",
+      "Hang Dơi",
+      "Sa Mạc",
+      "Vực Lún",
+      "Nghĩa Địa Cát",
+      "Suối Ma",
+      "Hầm Mộ Tầng 1",
+      "Hầm Mộ Tầng 3",
+      "Rừng Cao Nguyên",
+      "Vách Đá Cheo Leo",
+      "Lối Lên Thượng Giới",
+      "Đường Xuống Lòng Đất",
+      "Cổng Vào Hạ Giới",
+      "Mê Cung",
+      "Mê Cung Tầng 3",
+      "Thung lũng băng giá",
+      "Chân núi tuyết",
+      "Đèo băng giá",
+      "Vực thẳm sương mù",
+      "Trạm núi tuyết"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "67_3",
+        "x": 600,
+        "y": 192,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "74_2",
+        "x": 192,
+        "y": 360,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "77_2",
+        "x": 192,
+        "y": 336,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "93_2",
+        "x": 528,
+        "y": 336,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "94_2",
+        "x": 360,
+        "y": 240,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "95_2",
+        "x": 456,
+        "y": 120,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "96_1",
+        "x": 168,
+        "y": 624,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "97_2",
+        "x": 408,
+        "y": 120,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "98_2",
+        "x": 192,
+        "y": 120,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "old/67_3",
+        "x": 600,
+        "y": 192,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -54,
+    "name": "Mr Haku",
+    "idImg": 33,
+    "npcType": 25,
+    "spriteFile": "npc_33.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 35,
+      "frameHeight": 46,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Muốn đi đâu thì mau lên, thuyền ta sắp nhổ neo rồi. Phí vận chuyển là 500 vàng",
+    "chatHint": "Đồng ý",
+    "autoChats": [],
+    "menuOptions": [
+      "Đến Thành Phó Kho Báu"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "19_2",
+        "x": 1128,
+        "y": 144,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -53,
+    "name": "Mr Ballard",
+    "idImg": 32,
+    "npcType": 24,
+    "spriteFile": "npc_32.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 50,
+      "frameHeight": 50,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Chào hiệp sỹ trẻ.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [
+      "Chiến trường bắt đầu vào 21h30 phút hàng ngày"
+    ],
+    "menuOptions": [
+      "Đăng Ký Chiến trường",
+      "Hướng dẫn",
+      "Đổi đại bàng",
+      "Vào Chiến Trường"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "4_3",
+        "x": 384,
+        "y": 144,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -52,
+    "name": "Mr Paul",
+    "idImg": 31,
+    "npcType": 23,
+    "spriteFile": "npc_31.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 45,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": " Ta chuyên bán các loại thú cưỡi chất lượng cao. Hân hạnh phục vụ quý khách",
+    "chatHint": "Mua bán",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "34_1",
+        "x": 96,
+        "y": 240,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -49,
+    "name": "Bục top",
+    "idImg": -1,
+    "npcType": 0,
+    "spriteFile": null,
+    "spriteAvailable": false,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 1,
+      "frameWidth": 24,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0
+        ],
+        "interact": [
+          0
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "",
+    "chatHint": "",
+    "autoChats": [
+      "Cám ơn các bạn đã like cho mình,hihi!"
+    ],
+    "menuOptions": [
+      "Yêu thích",
+      "Shop Dola",
+      "Kết Hôn",
+      "Thông Tin Cá Nhân",
+      "Nhận quà hiếu chiến",
+      "BXH Top Rương",
+      "Khu Boss"
+    ],
+    "isZoneChanger": false,
+    "placements": []
+  },
+  {
+    "id": -48,
+    "name": "Khu",
+    "idImg": 29,
+    "npcType": 0,
+    "spriteFile": "npc_29.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 1,
+      "frameWidth": 27,
+      "frameHeight": 34,
+      "sequences": {
+        "idle": [
+          0
+        ],
+        "interact": [
+          0
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [
+      "Chuyển khu"
+    ],
+    "isZoneChanger": true,
+    "placements": [
+      {
+        "sourceGroup": "7_1",
+        "x": 576,
+        "y": 768,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -47,
+    "name": "Khu",
+    "idImg": 29,
+    "npcType": 0,
+    "spriteFile": "npc_29.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 1,
+      "frameWidth": 27,
+      "frameHeight": 34,
+      "sequences": {
+        "idle": [
+          0
+        ],
+        "interact": [
+          0
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "24_3",
+        "x": 144,
+        "y": 624,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "33_1",
+        "x": 408,
+        "y": 48,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "61_1",
+        "x": 120,
+        "y": 840,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "7_1",
+        "x": 168,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/33_2",
+        "x": 408,
+        "y": 48,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -46,
+    "name": "Khu",
+    "idImg": 29,
+    "npcType": 0,
+    "spriteFile": "npc_29.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 1,
+      "frameWidth": 27,
+      "frameHeight": 34,
+      "sequences": {
+        "idle": [
+          0
+        ],
+        "interact": [
+          0
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [
+      "Chuyển khu"
+    ],
+    "isZoneChanger": true,
+    "placements": [
+      {
+        "sourceGroup": "1_1",
+        "x": 960,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "24_3",
+        "x": 600,
+        "y": 1128,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "25_1",
+        "x": 768,
+        "y": 912,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "33_1",
+        "x": 888,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "61_1",
+        "x": 624,
+        "y": 648,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "7_1",
+        "x": 216,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_1",
+        "x": 960,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_1",
+        "x": 960,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_1",
+        "x": 960,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/33_2",
+        "x": 888,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -45,
+    "name": "Khu",
+    "idImg": 29,
+    "npcType": 0,
+    "spriteFile": "npc_29.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 1,
+      "frameWidth": 27,
+      "frameHeight": 34,
+      "sequences": {
+        "idle": [
+          0
+        ],
+        "interact": [
+          0
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [
+      "Chuyển khu"
+    ],
+    "isZoneChanger": true,
+    "placements": [
+      {
+        "sourceGroup": "11_2",
+        "x": 72,
+        "y": 768,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "12_1",
+        "x": 1272,
+        "y": 888,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "13_2",
+        "x": 72,
+        "y": 912,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "15_2",
+        "x": 408,
+        "y": 96,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "16_2",
+        "x": 504,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "18_1",
+        "x": 528,
+        "y": 96,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "19_1",
+        "x": 72,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_1",
+        "x": 96,
+        "y": 408,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "20_2",
+        "x": 840,
+        "y": 960,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "21_1",
+        "x": 72,
+        "y": 864,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "22_2",
+        "x": 1344,
+        "y": 240,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "23_1",
+        "x": 552,
+        "y": 1368,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "24_3",
+        "x": 1080,
+        "y": 408,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "25_1",
+        "x": 72,
+        "y": 480,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "26_2",
+        "x": 1248,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "27_1",
+        "x": 1104,
+        "y": 288,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "29_2",
+        "x": 360,
+        "y": 624,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "30_1",
+        "x": 72,
+        "y": 288,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "31_2",
+        "x": 648,
+        "y": 48,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "33_1",
+        "x": 72,
+        "y": 552,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "34_2",
+        "x": 648,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "35_1",
+        "x": 384,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "37_2",
+        "x": 1104,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "38_1",
+        "x": 552,
+        "y": 24,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "39_2",
+        "x": 240,
+        "y": 1080,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "3_1",
+        "x": 264,
+        "y": 768,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "40_1",
+        "x": 72,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "42_1",
+        "x": 456,
+        "y": 864,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "43_2",
+        "x": 312,
+        "y": 1080,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "44_1",
+        "x": 456,
+        "y": 672,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "4_2",
+        "x": 48,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "51_1",
+        "x": 72,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "5_2",
+        "x": 72,
+        "y": 240,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "61_1",
+        "x": 816,
+        "y": 96,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "71_1",
+        "x": 384,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "72_1",
+        "x": 168,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "7_1",
+        "x": 888,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "8_1",
+        "x": 1032,
+        "y": 168,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "9_2",
+        "x": 1104,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_1",
+        "x": 96,
+        "y": 408,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_1",
+        "x": 96,
+        "y": 408,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_1",
+        "x": 96,
+        "y": 408,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/33_2",
+        "x": 72,
+        "y": 552,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -44,
+    "name": "Miss Anna",
+    "idImg": 30,
+    "npcType": 21,
+    "spriteFile": "npc_30.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 32,
+      "frameHeight": 41,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Chào hiệp sĩ trẻ.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [
+      "Chú em muốn nhập code hả? Vào box zalo lấy code nhé"
+    ],
+    "menuOptions": [
+      "Nhận GiftCode",
+      "Tháo cánh",
+      "Tháo cải trang",
+      "Tháo mề đay",
+      "Tháo mặt nạ",
+      "Tháo cánh thời trang",
+      "Tháo áo choàng",
+      "Tháo tóc thời trang",
+      "Tháo vũ khí thời trang",
+      "Tháo tai nghe thời trang",
+      "Nhận đồ đã mua",
+      "Nhận quà top"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2",
+        "x": 360,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 360,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 360,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 360,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "34_1",
+        "x": 480,
+        "y": 672,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "69_2",
+        "x": 480,
+        "y": 264,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "93_2",
+        "x": 672,
+        "y": 504,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 360,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 360,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 360,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 360,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 360,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -43,
+    "name": "Khu",
+    "idImg": 29,
+    "npcType": 0,
+    "spriteFile": "npc_29.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 1,
+      "frameWidth": 27,
+      "frameHeight": 34,
+      "sequences": {
+        "idle": [
+          0
+        ],
+        "interact": [
+          0
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [
+      "Chuyển khu"
+    ],
+    "isZoneChanger": true,
+    "placements": [
+      {
+        "sourceGroup": "0_1",
+        "x": 768,
+        "y": 384,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "10_1",
+        "x": 360,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "11_2",
+        "x": 1200,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "12_1",
+        "x": 72,
+        "y": 792,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "13_2",
+        "x": 528,
+        "y": 96,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "14_1",
+        "x": 312,
+        "y": 648,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "15_2",
+        "x": 480,
+        "y": 1224,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "16_2",
+        "x": 672,
+        "y": 1152,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "17_1",
+        "x": 480,
+        "y": 768,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "18_1",
+        "x": 384,
+        "y": 648,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "19_1",
+        "x": 1176,
+        "y": 744,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_1",
+        "x": 600,
+        "y": 648,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "20_2",
+        "x": 216,
+        "y": 48,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "21_1",
+        "x": 792,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "22_2",
+        "x": 48,
+        "y": 648,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "23_1",
+        "x": 480,
+        "y": 48,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "24_3",
+        "x": 696,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "25_1",
+        "x": 744,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "26_2",
+        "x": 120,
+        "y": 240,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "27_1",
+        "x": 72,
+        "y": 216,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "28_1",
+        "x": 744,
+        "y": 288,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "29_2",
+        "x": 744,
+        "y": 240,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "2_1",
+        "x": 336,
+        "y": 648,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "30_1",
+        "x": 384,
+        "y": 48,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "31_2",
+        "x": 312,
+        "y": 648,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "32_1",
+        "x": 96,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "33_1",
+        "x": 192,
+        "y": 648,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "34_2",
+        "x": 120,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "35_1",
+        "x": 216,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "36_1",
+        "x": 552,
+        "y": 624,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "37_2",
+        "x": 96,
+        "y": 720,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "38_1",
+        "x": 72,
+        "y": 1152,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "39_2",
+        "x": 888,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "3_1",
+        "x": 816,
+        "y": 240,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "40_1",
+        "x": 1224,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "41_1",
+        "x": 96,
+        "y": 624,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "42_1",
+        "x": 840,
+        "y": 96,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "43_2",
+        "x": 288,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "44_1",
+        "x": 96,
+        "y": 672,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "45_1",
+        "x": 1080,
+        "y": 264,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "47_1",
+        "x": 696,
+        "y": 432,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "4_2",
+        "x": 768,
+        "y": 840,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "51_1",
+        "x": 1224,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "52_1",
+        "x": 240,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "54_1",
+        "x": 240,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "56_1",
+        "x": 408,
+        "y": 240,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "58_1",
+        "x": 144,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "5_2",
+        "x": 1152,
+        "y": 888,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "60_1",
+        "x": 432,
+        "y": 624,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "61_1",
+        "x": 360,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "62_1",
+        "x": 240,
+        "y": 792,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "63_1",
+        "x": 384,
+        "y": 168,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "64_1",
+        "x": 168,
+        "y": 408,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "65_1",
+        "x": 168,
+        "y": 624,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "66_1",
+        "x": 432,
+        "y": 408,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "67_1",
+        "x": 120,
+        "y": 408,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "68_1",
+        "x": 528,
+        "y": 288,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "69_1",
+        "x": 240,
+        "y": 264,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "6_1",
+        "x": 768,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "70_1",
+        "x": 240,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "71_1",
+        "x": 48,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "72_1",
+        "x": 384,
+        "y": 480,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "73_1",
+        "x": 288,
+        "y": 240,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "74_1",
+        "x": 192,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "75_1",
+        "x": 648,
+        "y": 96,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "76_1",
+        "x": 360,
+        "y": 480,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "77_1",
+        "x": 576,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "78_1",
+        "x": 576,
+        "y": 288,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "79_2",
+        "x": 216,
+        "y": 696,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "7_1",
+        "x": 624,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "82_2",
+        "x": 528,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "88_1",
+        "x": 552,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "89_1",
+        "x": 552,
+        "y": 504,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "8_1",
+        "x": 120,
+        "y": 936,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "90_1",
+        "x": 384,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "91_1",
+        "x": 768,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "92_1",
+        "x": 144,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "93_1",
+        "x": 168,
+        "y": 384,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "94_1",
+        "x": 96,
+        "y": 480,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "95_1",
+        "x": 456,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "96_3",
+        "x": 288,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "97_1",
+        "x": 576,
+        "y": 240,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "98_1",
+        "x": 264,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "9_2",
+        "x": 1392,
+        "y": 816,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_1",
+        "x": 600,
+        "y": 648,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_1",
+        "x": 600,
+        "y": 648,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "langphusuong/135_7",
+        "x": 648,
+        "y": 264,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_1",
+        "x": 600,
+        "y": 648,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/33_2",
+        "x": 192,
+        "y": 648,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/67_1",
+        "x": 120,
+        "y": 408,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -42,
+    "name": "Quản lý Chuồng thú",
+    "idImg": 27,
+    "npcType": 20,
+    "spriteFile": "npc_27.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 23,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Quản lý Chuồng thú",
+    "chatHint": "Chuồng thú",
+    "autoChats": [],
+    "menuOptions": [
+      "Chuồng thú",
+      "Shop thức ăn",
+      "Shop trứng",
+      "Tháo pet"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "50_2",
+        "x": 483,
+        "y": 322,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -41,
+    "name": "Tiên cánh",
+    "idImg": 26,
+    "npcType": 19,
+    "spriteFile": "npc_26.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 50,
+      "frameHeight": 38,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Tôi là Avia, tiên may cánh đến từ Đảo Trên Trời",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [
+      "Tạo cánh",
+      "Nâng cấp cánh",
+      "Kích hoạt cánh",
+      "Tách cánh"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "33_2",
+        "x": 768,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "68_2",
+        "x": 360,
+        "y": 96,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/33_1",
+        "x": 768,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -40,
+    "name": "Lính canh",
+    "idImg": 17,
+    "npcType": 14,
+    "spriteFile": "npc_17.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 42,
+      "frameHeight": 42,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Đây là thành phố kho báu, nơi bắt đầu của những anh hùng.",
+    "chatHint": "Chức năng",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "48_1",
+        "x": 432,
+        "y": 888,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -38,
+    "name": "Lính canh",
+    "idImg": 17,
+    "npcType": 14,
+    "spriteFile": "npc_17.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 42,
+      "frameHeight": 42,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Đây là thành phố kho báu, nơi bắt đầu của những anh hùng.",
+    "chatHint": "Chức năng",
+    "autoChats": [],
+    "menuOptions": [
+      "Tiếp tục chinh phục",
+      "Bỏ cuộc",
+      "Hướng dẫn"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "48_1",
+        "x": 984,
+        "y": 288,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -37,
+    "name": "Phó chỉ huy",
+    "idImg": 24,
+    "npcType": 17,
+    "spriteFile": "npc_24.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 38,
+      "frameHeight": 42,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Ta có một nhiệm vụ rất quan trọng đang cần mi giúp đỡ!",
+    "chatHint": "Giao tiếp",
+    "autoChats": [
+      "Và cứ thế mỗi ngày thêm một tý\nTa yêu nhau cho mãi tới muôn đời."
+    ],
+    "menuOptions": [
+      "Vào Ngã Tư Tử Thần",
+      "Giới thiệu",
+      "BXH phó bản",
+      "Đăng ký chiếm thành",
+      "Vào chiếm thành",
+      "Xem Điểm Hiện Tại",
+      "Nhận phần thưởng",
+      "Trở thành hiệp sĩ"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2",
+        "x": 600,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 600,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 600,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 600,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "34_1",
+        "x": 576,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "69_2",
+        "x": 384,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "93_2",
+        "x": 528,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 600,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 600,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 600,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 600,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 600,
+        "y": 528,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -36,
+    "name": "Pháp sư",
+    "idImg": 23,
+    "npcType": 16,
+    "spriteFile": "npc_23.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 36,
+      "frameHeight": 41,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Ta có thể gia tăng sức mạnh của một món đồ bằng thuật cường hóa chúng",
+    "chatHint": "Cường hóa",
+    "autoChats": [
+      "Ở đâu trăng có nhớ người\nỞ đây đang có một người nhớ trăng.."
+    ],
+    "menuOptions": [
+      "Cường Hóa Trang Bị",
+      "Shop Nguyên Liệu",
+      "Chuyển hóa",
+      "Hợp nguyên liệu mề đay",
+      "Mề đay chiến binh",
+      "Mề đay pháp sư",
+      "Mề đay sát thủ",
+      "Mề đay xạ thủ",
+      "Nâng cấp mề đay",
+      "Đổi dòng sát thương",
+      "Đổi dòng % sát thương",
+      "Hợp ngọc",
+      "Khảm ngọc",
+      "Đục lỗ"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2",
+        "x": 432,
+        "y": 552,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 432,
+        "y": 552,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 432,
+        "y": 552,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 432,
+        "y": 552,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "35_2",
+        "x": 312,
+        "y": 624,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "67_2",
+        "x": 192,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "93_2",
+        "x": 336,
+        "y": 552,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 432,
+        "y": 552,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 432,
+        "y": 552,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 432,
+        "y": 552,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 432,
+        "y": 552,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 432,
+        "y": 552,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/67_2",
+        "x": 192,
+        "y": 144,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -35,
+    "name": "Lính canh",
+    "idImg": 10,
+    "npcType": 4,
+    "spriteFile": "npc_10.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 44,
+      "frameHeight": 47,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Đây là nơi nguy hiểm nếu ngươi muốn sống thì tốt nhất là không nên vào.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "7_2",
+        "x": 744,
+        "y": 144,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -34,
+    "name": "Cướp biển",
+    "idImg": 22,
+    "npcType": 15,
+    "spriteFile": "npc_22.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 28,
+      "frameHeight": 42,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Ngọc thì ta có rất nhiều, nếu ngươi muốn ta có thể nhường lại cho một ít.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [
+      "Vòng xoay Vàng",
+      "Vòng xoay ngọc",
+      "Lịch sử"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "35_2",
+        "x": 600,
+        "y": 408,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "67_2",
+        "x": 552,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "7_2",
+        "x": 816,
+        "y": 408,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "old/67_2",
+        "x": 552,
+        "y": 360,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -33,
+    "name": "Đá dịch chuyển",
+    "idImg": 21,
+    "npcType": 8,
+    "spriteFile": "npc_21.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 4,
+      "frameWidth": 24,
+      "frameHeight": 48,
+      "sequences": {
+        "idle": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "interact": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [
+      "Làng Sói Trắng",
+      "Thành Phố Kho Báu",
+      "Thành Phố Cảng",
+      "Thị Trấn Mùa Đông",
+      "Khu Mua Bán",
+      "Hang Lửa",
+      "Rừng Ảo Giác",
+      "Thung Lũng Kỳ Bí",
+      "Hồ Kí Ức",
+      "Bờ Biển",
+      "Vực Đá",
+      "Rặng Đá Ngầm",
+      "Đầm Lầy",
+      "Đền Cổ",
+      "Hang Dơi",
+      "Sa Mạc",
+      "Vực Lún",
+      "Nghĩa Địa Cát",
+      "Suối Ma",
+      "Hầm Mộ Tầng 1",
+      "Hầm Mộ Tầng 3",
+      "Rừng Cao Nguyên",
+      "Vách Đá Cheo Leo",
+      "Lối Lên Thượng Giới",
+      "Đường Xuống Lòng Đất",
+      "Cổng Vào Hạ Giới",
+      "Mê Cung",
+      "Mê Cung Tầng 3",
+      "Thung lũng băng giá",
+      "Chân núi tuyết",
+      "Đèo băng giá",
+      "Vực thẳm sương mù",
+      "Trạm núi tuyết"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "20_1",
+        "x": 816,
+        "y": 936,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "22_1",
+        "x": 72,
+        "y": 672,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "24_2",
+        "x": 552,
+        "y": 432,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "26_1",
+        "x": 1176,
+        "y": 288,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "29_1",
+        "x": 384,
+        "y": 288,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "31_1",
+        "x": 360,
+        "y": 600,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "33_2",
+        "x": 528,
+        "y": 480,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "37_1",
+        "x": 168,
+        "y": 648,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "39_1",
+        "x": 168,
+        "y": 864,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "41_2",
+        "x": 216,
+        "y": 408,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "43_1",
+        "x": 384,
+        "y": 168,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "45_2",
+        "x": 1080,
+        "y": 168,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "50_1",
+        "x": 312,
+        "y": 240,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "old/33_1",
+        "x": 528,
+        "y": 480,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -32,
+    "name": "Bảng xếp hạng",
+    "idImg": 12,
+    "npcType": 12,
+    "spriteFile": "npc_12.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 1,
+      "frameWidth": 26,
+      "frameHeight": 34,
+      "sequences": {
+        "idle": [
+          0
+        ],
+        "interact": [
+          0
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [
+      "BXH Danh Vọng",
+      "BXH Cao Thủ",
+      "BXH Đi Buôn",
+      "BXH Đi Cướp",
+      "BXH Chiến Trường",
+      "BXH Sự Kiện",
+      "BXH Clan",
+      "BXH Hiếu chiến"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2",
+        "x": 528,
+        "y": 408,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 792,
+        "y": 456,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 792,
+        "y": 456,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 792,
+        "y": 456,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "33_2",
+        "x": 672,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "67_3",
+        "x": 504,
+        "y": 384,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "93_2",
+        "x": 264,
+        "y": 552,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 528,
+        "y": 408,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 792,
+        "y": 456,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 792,
+        "y": 456,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 792,
+        "y": 456,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 792,
+        "y": 456,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "old/33_1",
+        "x": 672,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/67_3",
+        "x": 504,
+        "y": 384,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -31,
+    "name": "Lính canh",
+    "idImg": 4,
+    "npcType": 4,
+    "spriteFile": "npc_4.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 44,
+      "frameHeight": 47,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Bước thêm vài bước nữa là ngươi sẽ tới được bìa rừng.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2",
+        "x": 48,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 48,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 48,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 48,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "93_2",
+        "x": 72,
+        "y": 384,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 48,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 48,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 48,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 48,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 48,
+        "y": 336,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -30,
+    "name": "Lính canh",
+    "idImg": 4,
+    "npcType": 4,
+    "spriteFile": "npc_4.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 44,
+      "frameHeight": 47,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Ra khỏi làng rồi thì ngươi không còn được bảo vệ đâu đấy.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2",
+        "x": 480,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 480,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 480,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 480,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 480,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 480,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 480,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 480,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 480,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -29,
+    "name": "Lính canh",
+    "idImg": 10,
+    "npcType": 4,
+    "spriteFile": "npc_10.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 44,
+      "frameHeight": 47,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Ngươi có thấy ngôi làng này thật bình yên không, và ta ở đây vì sự bình yên đó.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2",
+        "x": 600,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 600,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 600,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 600,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 600,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 600,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 600,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 600,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 600,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -28,
+    "name": "Lính canh",
+    "idImg": 18,
+    "npcType": 14,
+    "spriteFile": "npc_18.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 42,
+      "frameHeight": 42,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Đây không phải là nơi tham quan đâu nhóc, tránh ra xa nếu không muốn mất mạng.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "35_2",
+        "x": 480,
+        "y": 120,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -27,
+    "name": "Lính canh",
+    "idImg": 17,
+    "npcType": 14,
+    "spriteFile": "npc_17.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 42,
+      "frameHeight": 42,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Ngoài kia là một nơi nguy hiểm ngươi không nên ra đó đâu.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "34_1",
+        "x": 24,
+        "y": 312,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "70_2",
+        "x": 672,
+        "y": 96,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -26,
+    "name": "Lính canh",
+    "idImg": 18,
+    "npcType": 14,
+    "spriteFile": "npc_18.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 42,
+      "frameHeight": 42,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Chỉ có những anh hùng thực sự mới có thể giành chiến thắng.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "33_2",
+        "x": 528,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "67_3",
+        "x": 624,
+        "y": 120,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "68_2",
+        "x": 48,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "70_2",
+        "x": 96,
+        "y": 48,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/33_1",
+        "x": 528,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/67_3",
+        "x": 624,
+        "y": 120,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -25,
+    "name": "Lính canh",
+    "idImg": 17,
+    "npcType": 14,
+    "spriteFile": "npc_17.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 42,
+      "frameHeight": 42,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Đấu trường này chính là niềm tự hào của thành phố kho báu.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "33_2",
+        "x": 408,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "68_2",
+        "x": 48,
+        "y": 264,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "69_2",
+        "x": 0,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "70_2",
+        "x": 456,
+        "y": 672,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/33_1",
+        "x": 408,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -24,
+    "name": "Lính canh",
+    "idImg": 18,
+    "npcType": 14,
+    "spriteFile": "npc_18.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 42,
+      "frameHeight": 42,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Nếu rãnh không có gì làm thì đứng im đó, ta đang bận.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "25_2",
+        "x": 720,
+        "y": 96,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "67_3",
+        "x": 72,
+        "y": 360,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "68_2",
+        "x": 552,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "69_2",
+        "x": 648,
+        "y": 168,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "70_2",
+        "x": 360,
+        "y": 672,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/67_3",
+        "x": 72,
+        "y": 360,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -23,
+    "name": "Lính canh",
+    "idImg": 17,
+    "npcType": 14,
+    "spriteFile": "npc_17.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 42,
+      "frameHeight": 42,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Đây là thành phố kho báu, nơi bắt đầu của những anh hùng.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "25_2",
+        "x": 624,
+        "y": 96,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -22,
+    "name": "Alisama",
+    "idImg": 13,
+    "npcType": 9,
+    "spriteFile": "npc_13.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 22,
+      "frameHeight": 39,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Ngươi cần trang bị để chiến đấu à, ngươi tìm đúng người rồi đấy.",
+    "chatHint": "Mua bán",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "33_2",
+        "x": 264,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/33_1",
+        "x": 264,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -21,
+    "name": "Blackeye",
+    "idImg": 15,
+    "npcType": 11,
+    "spriteFile": "npc_15.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 36,
+      "frameHeight": 41,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Không có thứ vũ khí nào là vô địch chỉ có người sử dụng nó mới thực sự là nhà vô địch thôi.",
+    "chatHint": "Mua bán",
+    "autoChats": [],
+    "menuOptions": [
+      "Chiến Binh",
+      "Sát Thủ",
+      "Pháp Sư",
+      "Xạ Thủ"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "33_2",
+        "x": 96,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/33_1",
+        "x": 96,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -20,
+    "name": "Emma",
+    "idImg": 16,
+    "npcType": 13,
+    "spriteFile": "npc_16.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 22,
+      "frameHeight": 39,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Hãy luôn mang theo đủ máu và năng lượng trước mỗi trận chiến, nhớ đấy.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [],
+    "menuOptions": [
+      "Mua bán",
+      "Mở ly",
+      "Thuế",
+      "Nhận quà chiến trường",
+      "Đóng"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "33_2",
+        "x": 288,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/33_1",
+        "x": 288,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -19,
+    "name": "Benjamin",
+    "idImg": 14,
+    "npcType": 10,
+    "spriteFile": "npc_14.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 22,
+      "frameHeight": 36,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "Anh hùng không chỉ đơn giản là đánh bại được nhiều người hãy nhớ lấy điều đó. ",
+    "chatHint": "Bang Hội",
+    "autoChats": [],
+    "menuOptions": [
+      "Quản lý bang",
+      "Shop Icon",
+      "Shop Bang"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "34_1",
+        "x": 432,
+        "y": 144,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -16,
+    "name": "Người mẹ",
+    "idImg": 11,
+    "npcType": 8,
+    "spriteFile": "npc_11.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 23,
+      "frameHeight": 40,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Hãy ra đi và làm việc con cần phải làm.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "0_2",
+        "x": 120,
+        "y": 288,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -15,
+    "name": "Lính canh",
+    "idImg": 10,
+    "npcType": 4,
+    "spriteFile": "npc_10.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 44,
+      "frameHeight": 47,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Đây là làng sói trắng, mọi người ở đây họ đều rất thân thiện.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "0_2",
+        "x": 1224,
+        "y": 240,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "11_3",
+        "x": 1080,
+        "y": 552,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "24_1",
+        "x": 240,
+        "y": 936,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "72_2",
+        "x": 480,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "96_2",
+        "x": 408,
+        "y": 408,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -14,
+    "name": "Cột đá ghi nhớ",
+    "idImg": 9,
+    "npcType": 9,
+    "spriteFile": "npc_9.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 1,
+      "frameWidth": 25,
+      "frameHeight": 36,
+      "sequences": {
+        "idle": [
+          0
+        ],
+        "interact": [
+          0
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "10_2",
+        "x": 240,
+        "y": 504,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -13,
+    "name": "Cột đá ghi nhớ",
+    "idImg": 9,
+    "npcType": 9,
+    "spriteFile": "npc_9.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 1,
+      "frameWidth": 25,
+      "frameHeight": 36,
+      "sequences": {
+        "idle": [
+          0
+        ],
+        "interact": [
+          0
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "10_2",
+        "x": 648,
+        "y": 528,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -12,
+    "name": "Cột đá ghi nhớ",
+    "idImg": 9,
+    "npcType": 9,
+    "spriteFile": "npc_9.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 1,
+      "frameWidth": 25,
+      "frameHeight": 36,
+      "sequences": {
+        "idle": [
+          0
+        ],
+        "interact": [
+          0
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "10_2",
+        "x": 696,
+        "y": 192,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -11,
+    "name": "Cột đá ghi nhớ",
+    "idImg": 9,
+    "npcType": 9,
+    "spriteFile": "npc_9.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 1,
+      "frameWidth": 25,
+      "frameHeight": 36,
+      "sequences": {
+        "idle": [
+          0
+        ],
+        "interact": [
+          0
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "10_2",
+        "x": 264,
+        "y": 168,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -10,
+    "name": "Đá dịch chuyển",
+    "idImg": 8,
+    "npcType": 8,
+    "spriteFile": "npc_8.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 4,
+      "frameWidth": 25,
+      "frameHeight": 48,
+      "sequences": {
+        "idle": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "interact": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 1,
+    "blockHeightTiles": 1,
+    "greeting": "",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [
+      "Làng Sói Trắng",
+      "Thành Phố Kho Báu",
+      "Thành Phố Cảng",
+      "Thị Trấn Mùa Đông",
+      "Khu Mua Bán",
+      "Hang Lửa",
+      "Rừng Ảo Giác",
+      "Thung Lũng Kỳ Bí",
+      "Hồ Kí Ức",
+      "Bờ Biển",
+      "Vực Đá",
+      "Rặng Đá Ngầm",
+      "Đầm Lầy",
+      "Đền Cổ",
+      "Hang Dơi",
+      "Sa Mạc",
+      "Vực Lún",
+      "Nghĩa Địa Cát",
+      "Suối Ma",
+      "Hầm Mộ Tầng 1",
+      "Hầm Mộ Tầng 3",
+      "Rừng Cao Nguyên",
+      "Vách Đá Cheo Leo",
+      "Lối Lên Thượng Giới",
+      "Đường Xuống Lòng Đất",
+      "Cổng Vào Hạ Giới",
+      "Mê Cung",
+      "Mê Cung Tầng 3",
+      "Thung lũng băng giá",
+      "Chân núi tuyết",
+      "Đèo băng giá",
+      "Vực thẳm sương mù",
+      "Trạm núi tuyết"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "11_1",
+        "x": 336,
+        "y": 720,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "12_2",
+        "x": 168,
+        "y": 744,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "13_1",
+        "x": 96,
+        "y": 960,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "15_1",
+        "x": 528,
+        "y": 1104,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "16_1",
+        "x": 720,
+        "y": 1104,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "17_2",
+        "x": 696,
+        "y": 600,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "1_2",
+        "x": 528,
+        "y": 336,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 456,
+        "y": 432,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 456,
+        "y": 432,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 456,
+        "y": 432,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "33_2",
+        "x": 456,
+        "y": 672,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "4_1",
+        "x": 912,
+        "y": 672,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "5_1",
+        "x": 1080,
+        "y": 864,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "82_1",
+        "x": 672,
+        "y": 504,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "8_2",
+        "x": 840,
+        "y": 120,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "9_1",
+        "x": 1248,
+        "y": 840,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 528,
+        "y": 336,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 456,
+        "y": 432,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 456,
+        "y": 432,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 456,
+        "y": 432,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 456,
+        "y": 432,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      },
+      {
+        "sourceGroup": "old/33_1",
+        "x": 456,
+        "y": 672,
+        "blockWidthTiles": 1,
+        "blockHeightTiles": 1
+      }
+    ]
+  },
+  {
+    "id": -9,
+    "name": "Thủy thủ",
+    "idImg": 7,
+    "npcType": 7,
+    "spriteFile": "npc_7.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 28,
+      "frameHeight": 42,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Ngoài biển xa kia mới chính là nơi ta được sống.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "12_2",
+        "x": 1224,
+        "y": 696,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -8,
+    "name": "Zulu",
+    "idImg": 6,
+    "npcType": 6,
+    "spriteFile": "npc_6.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 26,
+      "frameHeight": 43,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Đừng nghĩ ta chỉ là một người phu xe, ta còn là một người dẫn đường cho bạn đấy.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [
+      "Chỉ mình em thôi và chỉ một\nMình em ngự trị trái tim anh."
+    ],
+    "menuOptions": [
+      "Cửa Hàng Tóc",
+      "Điểm danh hằng ngày",
+      "Nhiệm vụ hàng ngày",
+      "Đổi Qùa Đặc Biệt",
+      "Đổi coin sang ngọc",
+      "Đổi coin sang vàng",
+      "nhận exp",
+      "Đổi Mật Khẩu"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2",
+        "x": 96,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 96,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 96,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 96,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "35_2",
+        "x": 72,
+        "y": 648,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "93_2",
+        "x": 288,
+        "y": 240,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 96,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 96,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 96,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 96,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 96,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -7,
+    "name": "Aman",
+    "idImg": 5,
+    "npcType": 5,
+    "spriteFile": "npc_5.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 22,
+      "frameHeight": 36,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Ai cũng có những món đồ quý cần cất giữ. Và ta ở đây để giúp họ giữ chúng.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [
+      "Ôi hạnh phúc anh thấy mình nhỏ bé\nChép tình yêu trong trang giấy thơ ngây."
+    ],
+    "menuOptions": [
+      "Rương giữ đồ",
+      "Mở thêm 126 hành trang (1K ngọc)",
+      "Đăng ký tài khoản"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2",
+        "x": 840,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 840,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 840,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 840,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "33_2",
+        "x": 432,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "67_2",
+        "x": 192,
+        "y": 288,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "68_2",
+        "x": 144,
+        "y": 96,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "70_2",
+        "x": 144,
+        "y": 432,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "93_2",
+        "x": 456,
+        "y": 264,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 840,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 840,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 840,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 840,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 840,
+        "y": 312,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/33_1",
+        "x": 432,
+        "y": 456,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/67_2",
+        "x": 192,
+        "y": 288,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -6,
+    "name": "Lính canh",
+    "idImg": 4,
+    "npcType": 4,
+    "spriteFile": "npc_4.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 44,
+      "frameHeight": 47,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Đây là làng sói trắng, ngôi làng của hạnh phúc và niềm vui.",
+    "chatHint": "",
+    "autoChats": [],
+    "menuOptions": [],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "0_2",
+        "x": 1104,
+        "y": 240,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "11_3",
+        "x": 984,
+        "y": 552,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "24_1",
+        "x": 144,
+        "y": 936,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "72_2",
+        "x": 384,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "96_2",
+        "x": 312,
+        "y": 408,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -5,
+    "name": "Hammer",
+    "idImg": 3,
+    "npcType": 3,
+    "spriteFile": "npc_3.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 36,
+      "frameHeight": 41,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Chỉ có 1 thanh kiếm tốt mới xứng đáng với 1 anh hùng và chỉ có anh hùng thực sự mới xứng đáng với vũ khí của ta.",
+    "chatHint": "Mua bán",
+    "autoChats": [
+      "Từ nay tôi đã có người\nCó em đi đứng bên đời líu lo."
+    ],
+    "menuOptions": [
+      "Chiến Binh",
+      "Sát Thủ",
+      "Pháp Sư",
+      "Xạ Thủ",
+      "Chế tạo trang bị tinh tú",
+      "Nâng cấp trang bị tinh tú",
+      "Tháo Giáp Siêu Nhân",
+      "Tháo danh hiệu",
+      "Chế Tạo Giáp Siêu Nhân",
+      "Nâng cấp Giáp siên nhân",
+      "Ghép sách"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2",
+        "x": 168,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 168,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 168,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 168,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "69_2",
+        "x": 432,
+        "y": 48,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "93_2",
+        "x": 816,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 168,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 168,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 168,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 168,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 168,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -4,
+    "name": "Doubar",
+    "idImg": 2,
+    "npcType": 2,
+    "spriteFile": "npc_2.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 22,
+      "frameHeight": 39,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Tất nhiên giáp ở chỗ của ta là số 1 rồi.",
+    "chatHint": "Mua bán",
+    "autoChats": [
+      "Nếu đã hẹn biển cứ nằm im nhé!\nSóng ra khơi rồi sóng lại quay về."
+    ],
+    "menuOptions": [
+      "Chiến Binh",
+      "Sát Thủ",
+      "Pháp Sư",
+      "Xạ Thủ",
+      "Thông Tin Boss"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2",
+        "x": 192,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 192,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 192,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 192,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "93_2",
+        "x": 744,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 192,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 192,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 192,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 192,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 192,
+        "y": 576,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -3,
+    "name": "Lisa",
+    "idImg": 1,
+    "npcType": 1,
+    "spriteFile": "npc_1.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 22,
+      "frameHeight": 39,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Máu và năng lượng chưa bao giờ là thừa cả. Hãy nhớ điều đó.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [
+      "Với em dù lắm chua cay\nTình yêu trước gió càng lay càng bền."
+    ],
+    "menuOptions": [
+      "Mua bán",
+      "Mở ly",
+      "Thuế",
+      "Nhận quà chiến trường",
+      "Đóng"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2",
+        "x": 744,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 744,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 744,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 744,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "53_1",
+        "x": 288,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "54_2",
+        "x": 360,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "55_1",
+        "x": 120,
+        "y": 264,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "56_2",
+        "x": 264,
+        "y": 240,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "57_1",
+        "x": 240,
+        "y": 192,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "58_2",
+        "x": 96,
+        "y": 288,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "59_1",
+        "x": 240,
+        "y": 168,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "60_2",
+        "x": 144,
+        "y": 168,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "93_2",
+        "x": 192,
+        "y": 72,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 744,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 744,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 744,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 744,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 744,
+        "y": 120,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  },
+  {
+    "id": -2,
+    "name": "Zoro",
+    "idImg": 0,
+    "npcType": 0,
+    "spriteFile": "npc_0.png",
+    "spriteAvailable": true,
+    "spriteLayout": {
+      "type": "grid",
+      "cols": 1,
+      "rows": 2,
+      "frameWidth": 22,
+      "frameHeight": 39,
+      "sequences": {
+        "idle": [
+          0,
+          1
+        ],
+        "interact": [
+          0,
+          1
+        ]
+      },
+      "parts": null
+    },
+    "tickDivisor": 7,
+    "blockWidthTiles": 0,
+    "blockHeightTiles": 0,
+    "greeting": "Ta thấy từ con một nguồn sức mạnh rất lớn, hãy cố gắng luyện tập.",
+    "chatHint": "Giao tiếp",
+    "autoChats": [
+      "Nắng mưa là chuyện của trời\nTương tư là chuyện của tôi yêu nàng."
+    ],
+    "menuOptions": [
+      "Quản lý bang",
+      "Shop Icon",
+      "Shop Bang"
+    ],
+    "isZoneChanger": false,
+    "placements": [
+      {
+        "sourceGroup": "1_2",
+        "x": 720,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_co den keo quan",
+        "x": 720,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_hlw",
+        "x": 720,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "1_2_tet",
+        "x": 720,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "93_2",
+        "x": 288,
+        "y": 384,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event1/1_2",
+        "x": 720,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2",
+        "x": 720,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event4/1_2_tet",
+        "x": 720,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "event5/1_2_hlw",
+        "x": 720,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      },
+      {
+        "sourceGroup": "old/1_2",
+        "x": 720,
+        "y": 600,
+        "blockWidthTiles": 0,
+        "blockHeightTiles": 0
+      }
+    ]
+  }
+]

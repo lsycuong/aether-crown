@@ -1,0 +1,122 @@
+[
+  {
+    "file": "bg1_0.png",
+    "width": 256,
+    "height": 92
+  },
+  {
+    "file": "bg1_1.png",
+    "width": 256,
+    "height": 85
+  },
+  {
+    "file": "bg1_2.png",
+    "width": 256,
+    "height": 110
+  },
+  {
+    "file": "bg2_0.png",
+    "width": 120,
+    "height": 72
+  },
+  {
+    "file": "bg2_1.png",
+    "width": 120,
+    "height": 28
+  },
+  {
+    "file": "bg2_20.png",
+    "width": 120,
+    "height": 77
+  },
+  {
+    "file": "bg2_21.png",
+    "width": 120,
+    "height": 77
+  },
+  {
+    "file": "bg2_22.png",
+    "width": 120,
+    "height": 77
+  },
+  {
+    "file": "bg3_0.png",
+    "width": 253,
+    "height": 108
+  },
+  {
+    "file": "bg3_1.png",
+    "width": 96,
+    "height": 72
+  },
+  {
+    "file": "boat.png",
+    "width": 50,
+    "height": 41
+  },
+  {
+    "file": "cloud0.png",
+    "width": 200,
+    "height": 111
+  },
+  {
+    "file": "cloud1.png",
+    "width": 130,
+    "height": 60
+  },
+  {
+    "file": "cloud2.png",
+    "width": 130,
+    "height": 54
+  },
+  {
+    "file": "floating.png",
+    "width": 79,
+    "height": 62
+  },
+  {
+    "file": "may0.png",
+    "width": 80,
+    "height": 19
+  },
+  {
+    "file": "may1.png",
+    "width": 80,
+    "height": 19
+  },
+  {
+    "file": "nhabe1.png",
+    "width": 72,
+    "height": 76
+  },
+  {
+    "file": "nhabe2.png",
+    "width": 112,
+    "height": 57
+  },
+  {
+    "file": "nhabe3.png",
+    "width": 94,
+    "height": 54
+  },
+  {
+    "file": "nhabe4.png",
+    "width": 105,
+    "height": 63
+  },
+  {
+    "file": "sea.png",
+    "width": 48,
+    "height": 72
+  },
+  {
+    "file": "seabg.png",
+    "width": 24,
+    "height": 48
+  },
+  {
+    "file": "sky.png",
+    "width": 256,
+    "height": 77
+  }
+]

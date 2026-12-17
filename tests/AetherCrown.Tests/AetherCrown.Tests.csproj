@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\IO\**\*.cs" Link="IO\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\..\src\RealmData\**\*.cs" Link="RealmData\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\..\src\Map\**\*.cs" Link="Map\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\..\src\Pathing\**\*.cs" Link="Pathing\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\..\src\SimCore\**\*.cs" Link="SimCore\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\..\src\Units\**\*.cs" Link="Units\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\..\src\AI\**\*.cs" Link="AI\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\..\src\Net\**\*.cs" Link="Net\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\..\src\Rendering\RwMegaAtlasPacker.cs" Link="Rendering\RwMegaAtlasPacker.cs" />
+    <Compile Include="..\..\src\Rendering\Realm2D\RealmSpriteAtlas.Packer.cs" Link="Rendering\Realm2D\RealmSpriteAtlas.Packer.cs" />
+    <Compile Include="..\..\src\Rendering\Realm2D\RealmActorAtlasCache.cs" Link="Rendering\Realm2D\RealmActorAtlasCache.cs" />
+    <Compile Include="..\..\src\Rendering\Realm2D\RealmCombatAtlasCache.cs" Link="Rendering\Realm2D\RealmCombatAtlasCache.cs" />
+    <Compile Include="..\..\src\Rendering\Realm2D\RealmActorPainter.cs" Link="Rendering\Realm2D\RealmActorPainter.cs" />
+    <Compile Include="..\..\src\Rendering\Realm2D\RealmActorPainter.ActorEmitter.cs" Link="Rendering\Realm2D\RealmActorPainter.ActorEmitter.cs" />
+    <Compile Include="..\..\src\Rendering\Realm2D\RealmActorPainter.MountEmitter.cs" Link="Rendering\Realm2D\RealmActorPainter.MountEmitter.cs" />
+    <Compile Include="..\..\src\Rendering\Realm2D\RealmActorPainter.PetEmitter.cs" Link="Rendering\Realm2D\RealmActorPainter.PetEmitter.cs" />
+    <Compile Include="..\..\src\Rendering\Realm2D\RealmWorldEntityPainter.cs" Link="Rendering\Realm2D\RealmWorldEntityPainter.cs" />
+    <Compile Include="..\..\src\Rendering\Realm2D\WorldRenderLogic.cs" Link="Rendering\Realm2D\WorldRenderLogic.cs" />
+    <Compile Include="..\..\src\Rendering\Realm2D\WorldPropAndEffectBatcher.cs" Link="Rendering\Realm2D\WorldPropAndEffectBatcher.cs" />
+    <Compile Include="..\..\src\Rendering\Realm2D\WorldWeatherSimulator.cs" Link="Rendering\Realm2D\WorldWeatherSimulator.cs" />
+    <Compile Include="..\..\src\Rendering\UnitVisualSpec.cs" Link="Rendering\UnitVisualSpec.cs" />
+    <Compile Include="..\..\src\Rendering\UnitKinematicsSpec.cs" Link="Rendering\UnitKinematicsSpec.cs" />
+    <Compile Include="..\..\src\Rendering\Rig\**\*.cs" Link="Rendering\Rig\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\..\src\Audio\RwMusicStateMachine.cs" Link="Audio\RwMusicStateMachine.cs" />
+    <Compile Include="..\..\src\UI\StringsLoader.cs" Link="UI\StringsLoader.cs" />
+    <Compile Include="..\..\src\UI\RwGameSettings.cs" Link="UI\RwGameSettings.cs" />
+    <Compile Include="..\..\src\UI\KeyBindingCatalog.cs" Link="UI\KeyBindingCatalog.cs" />
+    <Compile Include="..\..\src\UI\RwLeaderboardStore.cs" Link="UI\RwLeaderboardStore.cs" />
+    <Compile Include="..\..\src\UI\UiViewStateSnapshot.cs" Link="UI\UiViewStateSnapshot.cs" />
+    <Compile Include="..\..\src\UI\DispatchCatalog.cs" Link="UI\DispatchCatalog.cs" />
+    <Compile Include="..\..\src\UI\Hud\InGameHudLogic.cs" Link="UI\InGameHudLogic.cs" />
+    <Compile Include="..\..\src\UI\Hud\InGameHudLogic.SnapshotInspector.cs" Link="UI\InGameHudLogic.SnapshotInspector.cs" />
+  </ItemGroup>
+</Project>

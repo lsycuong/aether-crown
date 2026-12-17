@@ -1,0 +1,35 @@
+# Godot 4 & .NET
+.godot/
+.mono/
+build/
+export/
+bin/
+obj/
+*.user
+*.suo
+*.tmp
+*.log
+
+# Python & asset pipeline intermediates
+.venv/
+venv/
+__pycache__/
+*.pyc
+tools/open_source/.venv/
+tools/asset_pipeline/raw/
+tools/asset_pipeline/generated_halls/
+tools/asset_pipeline/generated_halls_v2/
+tools/asset_pipeline/test_gemini/
+tools/asset_pipeline/style_ref/
+
+# Packaged binaries & OS artifacts
+*.exe
+*.pck
+*.zip
+*.rar
+*.tar.gz
+.DS_Store
+Thumbs.db
+
+tools/open_source/DragonBonesCSharp/
+tools/open_source/coa_tools/

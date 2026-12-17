@@ -1,0 +1,133 @@
+{
+  "id": 56,
+  "spriteRegions": [
+    {
+      "id": 0,
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "id": 1,
+      "x": 10,
+      "y": 0,
+      "w": 7,
+      "h": 7
+    },
+    {
+      "id": 2,
+      "x": 5,
+      "y": 0,
+      "w": 5,
+      "h": 5
+    },
+    {
+      "id": 3,
+      "x": 2,
+      "y": 0,
+      "w": 3,
+      "h": 3
+    },
+    {
+      "id": 4,
+      "x": 1,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    }
+  ],
+  "frames": [
+    [
+      {
+        "dx": -8,
+        "dy": -29,
+        "regionIndex": 3
+      },
+      {
+        "dx": -6,
+        "dy": -15,
+        "regionIndex": 1
+      }
+    ],
+    [
+      {
+        "dx": -9,
+        "dy": -30,
+        "regionIndex": 2
+      },
+      {
+        "dx": -8,
+        "dy": -18,
+        "regionIndex": 4
+      },
+      {
+        "dx": 8,
+        "dy": -16,
+        "regionIndex": 3
+      }
+    ],
+    [
+      {
+        "dx": -9,
+        "dy": -19,
+        "regionIndex": 3
+      },
+      {
+        "dx": 7,
+        "dy": -17,
+        "regionIndex": 2
+      },
+      {
+        "dx": -10,
+        "dy": -31,
+        "regionIndex": 1
+      },
+      {
+        "dx": -4,
+        "dy": -13,
+        "regionIndex": 3
+      },
+      {
+        "dx": 12,
+        "dy": -27,
+        "regionIndex": 4
+      }
+    ],
+    [
+      {
+        "dx": 6,
+        "dy": -18,
+        "regionIndex": 1
+      },
+      {
+        "dx": -5,
+        "dy": -14,
+        "regionIndex": 2
+      },
+      {
+        "dx": 11,
+        "dy": -28,
+        "regionIndex": 3
+      }
+    ]
+  ],
+  "sequence": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3
+  ],
+  "trailing": [
+    50,
+    50
+  ]
+}

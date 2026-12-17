@@ -1,0 +1,627 @@
+{
+  "frameRate": 60,
+  "name": "aether_crown_rigs",
+  "version": "5.5",
+  "compatibleVersion": "5.5",
+  "armature": [
+    {
+      "name": "Character",
+      "frameRate": 60,
+      "bone": [
+        { "name": "Torso" },
+        { "name": "Head", "parent": "Torso" },
+        { "name": "LegFront" },
+        { "name": "LegBack" },
+        { "name": "ArmFront", "parent": "Torso" },
+        { "name": "ArmBack", "parent": "Torso" },
+        { "name": "Cloak", "parent": "Torso" }
+      ],
+      "animation": [
+        {
+          "name": "IdleBreathe",
+          "duration": 120,
+          "playTimes": 0,
+          "fadeInTime": 0.14,
+          "bone": [
+            {
+              "name": "Torso",
+              "translateFrame": [
+                { "duration": 60, "y": -0.85, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 60, "y": 0.85, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "y": -0.85 }
+              ],
+              "scaleFrame": [
+                { "duration": 60, "x": 1.02, "y": 0.965, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 60, "x": 0.98, "y": 1.035, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "x": 1.02, "y": 0.965 }
+              ]
+            },
+            {
+              "name": "Head",
+              "translateFrame": [
+                { "duration": 60, "y": -1.15, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 60, "y": 1.15, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "y": -1.15 }
+              ],
+              "rotateFrame": [
+                { "duration": 60, "rotate": -2.0, "curve": [0.37, 0.0, 0.63, 1.0] },
+                { "duration": 60, "rotate": 2.0, "curve": [0.37, 0.0, 0.63, 1.0] },
+                { "duration": 0, "rotate": -2.0 }
+              ]
+            },
+            {
+              "name": "ArmFront",
+              "rotateFrame": [
+                { "duration": 60, "rotate": -3.4, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 60, "rotate": 3.4, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "rotate": -3.4 }
+              ]
+            },
+            {
+              "name": "ArmBack",
+              "rotateFrame": [
+                { "duration": 60, "rotate": 2.9, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 60, "rotate": -2.9, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "rotate": 2.9 }
+              ]
+            },
+            {
+              "name": "Cloak",
+              "rotateFrame": [
+                { "duration": 45, "rotate": -4.6, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 45, "rotate": 4.6, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 30, "rotate": -1.2, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 0, "rotate": -4.6 }
+              ],
+              "scaleFrame": [
+                { "duration": 60, "x": 1.0, "y": 1.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 60, "x": 1.05, "y": 1.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "x": 1.0, "y": 1.0 }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Walk",
+          "duration": 40,
+          "playTimes": 0,
+          "fadeInTime": 0.14,
+          "bone": [
+            {
+              "name": "Torso",
+              "translateFrame": [
+                { "duration": 10, "y": 0.0, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 10, "y": -2.2, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 10, "y": 0.0, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 10, "y": -2.2, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 0, "y": 0.0 }
+              ],
+              "rotateFrame": [
+                { "duration": 20, "rotate": 2.3, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 20, "rotate": 5.7, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "rotate": 2.3 }
+              ],
+              "scaleFrame": [
+                { "duration": 10, "x": 1.03, "y": 0.97, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 10, "x": 0.98, "y": 1.02, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 10, "x": 1.03, "y": 0.97, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 10, "x": 0.98, "y": 1.02, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 0, "x": 1.03, "y": 0.97 }
+              ]
+            },
+            {
+              "name": "Head",
+              "translateFrame": [
+                { "duration": 10, "y": 0.2, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 10, "y": -2.4, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 10, "y": 0.2, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 10, "y": -2.4, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 0, "y": 0.2 }
+              ],
+              "rotateFrame": [
+                { "duration": 20, "rotate": -3.5, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 20, "rotate": -1.2, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "rotate": -3.5 }
+              ]
+            },
+            {
+              "name": "LegFront",
+              "rotateFrame": [
+                { "duration": 20, "rotate": 25.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 20, "rotate": -25.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 0, "rotate": 25.0 }
+              ],
+              "translateFrame": [
+                { "duration": 10, "y": 0.0, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 10, "y": -2.0, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 20, "y": 0.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "y": 0.0 }
+              ]
+            },
+            {
+              "name": "LegBack",
+              "rotateFrame": [
+                { "duration": 20, "rotate": -25.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 20, "rotate": 25.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 0, "rotate": -25.0 }
+              ],
+              "translateFrame": [
+                { "duration": 20, "y": 0.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 10, "y": -2.0, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 10, "y": 0.0, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 0, "y": 0.0 }
+              ]
+            },
+            {
+              "name": "ArmFront",
+              "rotateFrame": [
+                { "duration": 20, "rotate": -28.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 20, "rotate": 28.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 0, "rotate": -28.0 }
+              ]
+            },
+            {
+              "name": "ArmBack",
+              "rotateFrame": [
+                { "duration": 20, "rotate": 25.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 20, "rotate": -25.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 0, "rotate": 25.0 }
+              ]
+            },
+            {
+              "name": "Cloak",
+              "rotateFrame": [
+                { "duration": 12, "rotate": -12.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 14, "rotate": -2.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 14, "rotate": -15.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "rotate": -12.0 }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Run",
+          "duration": 26,
+          "playTimes": 0,
+          "fadeInTime": 0.12,
+          "bone": [
+            {
+              "name": "Torso",
+              "translateFrame": [
+                { "duration": 6, "y": 0.2, "curve": [0.18, 0.72, 0.35, 1.0] },
+                { "duration": 7, "y": -3.1, "curve": [0.65, 0.0, 0.75, 0.25] },
+                { "duration": 6, "y": 0.2, "curve": [0.18, 0.72, 0.35, 1.0] },
+                { "duration": 7, "y": -3.1, "curve": [0.65, 0.0, 0.75, 0.25] },
+                { "duration": 0, "y": 0.2 }
+              ],
+              "rotateFrame": [
+                { "duration": 13, "rotate": 11.5, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 13, "rotate": 15.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "rotate": 11.5 }
+              ],
+              "scaleFrame": [
+                { "duration": 6, "x": 1.06, "y": 0.94, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 7, "x": 0.96, "y": 1.05, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 6, "x": 1.06, "y": 0.94, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 7, "x": 0.96, "y": 1.05, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 0, "x": 1.06, "y": 0.94 }
+              ]
+            },
+            {
+              "name": "Head",
+              "translateFrame": [
+                { "duration": 6, "y": 0.0, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 7, "y": -3.3, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 6, "y": 0.0, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 7, "y": -3.3, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 0, "y": 0.0 }
+              ],
+              "rotateFrame": [
+                { "duration": 13, "rotate": -6.5, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 13, "rotate": -4.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "rotate": -6.5 }
+              ]
+            },
+            {
+              "name": "LegFront",
+              "rotateFrame": [
+                { "duration": 13, "rotate": 40.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 13, "rotate": -40.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 0, "rotate": 40.0 }
+              ],
+              "translateFrame": [
+                { "duration": 6, "y": 0.0, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 7, "y": -2.8, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 13, "y": 0.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "y": 0.0 }
+              ]
+            },
+            {
+              "name": "LegBack",
+              "rotateFrame": [
+                { "duration": 13, "rotate": -40.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 13, "rotate": 40.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 0, "rotate": -40.0 }
+              ],
+              "translateFrame": [
+                { "duration": 13, "y": 0.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 6, "y": -2.8, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 7, "y": 0.0, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 0, "y": 0.0 }
+              ]
+            },
+            {
+              "name": "ArmFront",
+              "rotateFrame": [
+                { "duration": 13, "rotate": -55.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 13, "rotate": 25.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 0, "rotate": -55.0 }
+              ]
+            },
+            {
+              "name": "ArmBack",
+              "rotateFrame": [
+                { "duration": 13, "rotate": 48.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 13, "rotate": -26.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 0, "rotate": 48.0 }
+              ]
+            },
+            {
+              "name": "Cloak",
+              "rotateFrame": [
+                { "duration": 9, "rotate": -26.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 9, "rotate": -12.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 8, "rotate": -29.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "rotate": -26.0 }
+              ],
+              "scaleFrame": [
+                { "duration": 26, "x": 1.10, "y": 0.96, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "x": 1.10, "y": 0.96 }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AttackWorkFire",
+          "duration": 30,
+          "playTimes": 1,
+          "fadeInTime": 0.08,
+          "bone": [
+            {
+              "name": "ArmFront",
+              "rotateFrame": [
+                { "duration": 9, "rotate": 0.0, "curve": [0.45, 0.0, 0.55, 1.0] },
+                { "duration": 7, "rotate": -64.0, "curve": [0.16, 0.92, 0.28, 1.0] },
+                { "duration": 14, "rotate": 84.0, "curve": [0.34, 1.56, 0.64, 1.0] },
+                { "duration": 0, "rotate": 0.0 }
+              ],
+              "translateFrame": [
+                { "duration": 8, "x": 0.0, "curve": [0.45, 0.0, 0.55, 1.0] },
+                { "duration": 8, "x": -1.2, "curve": [0.16, 0.92, 0.28, 1.0] },
+                { "duration": 14, "x": 3.0, "curve": [0.34, 1.56, 0.64, 1.0] },
+                { "duration": 0, "x": 0.0 }
+              ]
+            },
+            {
+              "name": "Torso",
+              "rotateFrame": [
+                { "duration": 8, "rotate": 0.0, "curve": [0.45, 0.0, 0.55, 1.0] },
+                { "duration": 8, "rotate": -11.0, "curve": [0.16, 0.92, 0.28, 1.0] },
+                { "duration": 14, "rotate": 15.5, "curve": [0.34, 1.56, 0.64, 1.0] },
+                { "duration": 0, "rotate": 0.0 }
+              ],
+              "scaleFrame": [
+                { "duration": 8, "x": 1.0, "y": 1.0, "curve": [0.45, 0.0, 0.55, 1.0] },
+                { "duration": 8, "x": 1.09, "y": 0.91, "curve": [0.16, 0.92, 0.28, 1.0] },
+                { "duration": 14, "x": 0.88, "y": 1.13, "curve": [0.34, 1.56, 0.64, 1.0] },
+                { "duration": 0, "x": 1.0, "y": 1.0 }
+              ],
+              "translateFrame": [
+                { "duration": 8, "x": 0.0, "curve": [0.45, 0.0, 0.55, 1.0] },
+                { "duration": 8, "x": -0.9, "curve": [0.16, 0.92, 0.28, 1.0] },
+                { "duration": 14, "x": 2.8, "curve": [0.34, 1.56, 0.64, 1.0] },
+                { "duration": 0, "x": 0.0 }
+              ]
+            },
+            {
+              "name": "Cloak",
+              "rotateFrame": [
+                { "duration": 8, "rotate": 4.0, "curve": [0.45, 0.0, 0.55, 1.0] },
+                { "duration": 8, "rotate": 16.0, "curve": [0.16, 0.92, 0.28, 1.0] },
+                { "duration": 14, "rotate": -22.0, "curve": [0.34, 1.56, 0.64, 1.0] },
+                { "duration": 0, "rotate": 4.0 }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wounded",
+          "duration": 72,
+          "playTimes": 0,
+          "fadeInTime": 0.14,
+          "bone": [
+            {
+              "name": "Torso",
+              "translateFrame": [
+                { "duration": 36, "y": 2.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 36, "y": 4.2, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "y": 2.0 }
+              ],
+              "rotateFrame": [
+                { "duration": 36, "rotate": 14.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 36, "rotate": 19.5, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "rotate": 14.0 }
+              ],
+              "scaleFrame": [
+                { "duration": 72, "x": 1.04, "y": 0.93 }
+              ]
+            },
+            {
+              "name": "LegFront",
+              "rotateFrame": [
+                { "duration": 36, "rotate": 15.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 36, "rotate": -15.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 0, "rotate": 15.0 }
+              ]
+            },
+            {
+              "name": "LegBack",
+              "rotateFrame": [
+                { "duration": 36, "rotate": -15.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 36, "rotate": 15.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 0, "rotate": -15.0 }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "DeathCollapse",
+          "duration": 48,
+          "playTimes": 1,
+          "fadeInTime": 0.06,
+          "bone": [
+            {
+              "name": "Torso",
+              "rotateFrame": [
+                { "duration": 26, "rotate": 0.0, "curve": [0.55, 0.0, 0.85, 0.35] },
+                { "duration": 10, "rotate": 88.0, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 12, "rotate": 76.0, "curve": [0.55, 0.0, 0.85, 0.6] },
+                { "duration": 0, "rotate": 86.0 }
+              ],
+              "translateFrame": [
+                { "duration": 26, "x": 0.0, "y": 0.0, "curve": [0.55, 0.0, 0.85, 0.35] },
+                { "duration": 10, "x": 4.2, "y": 9.5, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 12, "x": 4.8, "y": 7.4, "curve": [0.55, 0.0, 0.85, 0.6] },
+                { "duration": 0, "x": 5.0, "y": 9.0 }
+              ],
+              "scaleFrame": [
+                { "duration": 26, "x": 1.0, "y": 1.0, "curve": [0.55, 0.0, 0.85, 0.35] },
+                { "duration": 10, "x": 1.12, "y": 0.86, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 12, "x": 0.98, "y": 1.02, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "x": 1.04, "y": 0.92 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MonsterBoss",
+      "frameRate": 60,
+      "bone": [
+        { "name": "Torso" },
+        { "name": "NeckHead", "parent": "Torso" },
+        { "name": "LowerJaw", "parent": "NeckHead" },
+        { "name": "WingLeft", "parent": "Torso" },
+        { "name": "WingRight", "parent": "Torso" },
+        { "name": "TailSeg0", "parent": "Torso" },
+        { "name": "TailSeg1", "parent": "TailSeg0" },
+        { "name": "TailSeg2", "parent": "TailSeg1" }
+      ],
+      "animation": [
+        {
+          "name": "IdleBreathe",
+          "duration": 96,
+          "playTimes": 0,
+          "fadeInTime": 0.16,
+          "bone": [
+            {
+              "name": "Torso",
+              "translateFrame": [
+                { "duration": 48, "y": -1.6, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 48, "y": 1.6, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "y": -1.6 }
+              ],
+              "scaleFrame": [
+                { "duration": 48, "x": 1.025, "y": 0.97, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 48, "x": 0.98, "y": 1.035, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "x": 1.025, "y": 0.97 }
+              ]
+            },
+            {
+              "name": "WingLeft",
+              "rotateFrame": [
+                { "duration": 42, "rotate": -38.0, "curve": [0.32, 0.0, 0.52, 1.0] },
+                { "duration": 54, "rotate": 14.0, "curve": [0.42, 0.0, 0.68, 1.0] },
+                { "duration": 0, "rotate": -38.0 }
+              ]
+            },
+            {
+              "name": "TailSeg0",
+              "rotateFrame": [
+                { "duration": 48, "rotate": -13.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 48, "rotate": 13.0, "curve": [0.45, 0.05, 0.55, 0.95] },
+                { "duration": 0, "rotate": -13.0 }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AttackWorkFire",
+          "duration": 36,
+          "playTimes": 1,
+          "fadeInTime": 0.10,
+          "bone": [
+            {
+              "name": "NeckHead",
+              "translateFrame": [
+                { "duration": 10, "x": 0.0, "y": 0.0, "curve": [0.45, 0.0, 0.55, 1.0] },
+                { "duration": 10, "x": -5.8, "y": -3.2, "curve": [0.16, 0.92, 0.28, 1.0] },
+                { "duration": 16, "x": 8.2, "y": -2.4, "curve": [0.34, 1.56, 0.64, 1.0] },
+                { "duration": 0, "x": 0.0, "y": 0.0 }
+              ],
+              "rotateFrame": [
+                { "duration": 10, "rotate": 0.0, "curve": [0.45, 0.0, 0.55, 1.0] },
+                { "duration": 10, "rotate": -14.0, "curve": [0.16, 0.92, 0.28, 1.0] },
+                { "duration": 16, "rotate": 16.0, "curve": [0.34, 1.56, 0.64, 1.0] },
+                { "duration": 0, "rotate": 0.0 }
+              ]
+            },
+            {
+              "name": "LowerJaw",
+              "rotateFrame": [
+                { "duration": 10, "rotate": 4.0, "curve": [0.45, 0.0, 0.55, 1.0] },
+                { "duration": 10, "rotate": 10.0, "curve": [0.16, 0.92, 0.28, 1.0] },
+                { "duration": 16, "rotate": 42.0, "curve": [0.34, 1.56, 0.64, 1.0] },
+                { "duration": 0, "rotate": 4.0 }
+              ]
+            },
+            {
+              "name": "Torso",
+              "scaleFrame": [
+                { "duration": 10, "x": 1.0, "y": 1.0, "curve": [0.45, 0.0, 0.55, 1.0] },
+                { "duration": 10, "x": 0.93, "y": 1.08, "curve": [0.16, 0.92, 0.28, 1.0] },
+                { "duration": 16, "x": 1.11, "y": 0.92, "curve": [0.34, 1.56, 0.64, 1.0] },
+                { "duration": 0, "x": 1.0, "y": 1.0 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vehicle",
+      "frameRate": 60,
+      "bone": [
+        { "name": "Chassis" },
+        { "name": "TurretOrArm", "parent": "Chassis" },
+        { "name": "Canopy", "parent": "Chassis" }
+      ],
+      "animation": [
+        {
+          "name": "IdleBreathe",
+          "duration": 60,
+          "playTimes": 0,
+          "fadeInTime": 0.14,
+          "bone": [
+            {
+              "name": "Chassis",
+              "translateFrame": [
+                { "duration": 30, "y": -0.5, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 30, "y": 0.5, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "y": -0.5 }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Walk",
+          "duration": 24,
+          "playTimes": 0,
+          "fadeInTime": 0.10,
+          "bone": [
+            {
+              "name": "Chassis",
+              "translateFrame": [
+                { "duration": 6, "y": 0.4, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 6, "y": -1.5, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 6, "y": 0.4, "curve": [0.22, 0.61, 0.36, 1.0] },
+                { "duration": 6, "y": -1.5, "curve": [0.55, 0.06, 0.68, 0.19] },
+                { "duration": 0, "y": 0.4 }
+              ],
+              "rotateFrame": [
+                { "duration": 12, "rotate": -1.8, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 12, "rotate": 1.8, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "rotate": -1.8 }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AttackWorkFire",
+          "duration": 32,
+          "playTimes": 1,
+          "fadeInTime": 0.06,
+          "bone": [
+            {
+              "name": "TurretOrArm",
+              "rotateFrame": [
+                { "duration": 9, "rotate": -20.0, "curve": [0.45, 0.0, 0.55, 1.0] },
+                { "duration": 7, "rotate": -78.0, "curve": [0.16, 0.92, 0.28, 1.0] },
+                { "duration": 16, "rotate": 32.0, "curve": [0.34, 1.56, 0.64, 1.0] },
+                { "duration": 0, "rotate": -20.0 }
+              ]
+            },
+            {
+              "name": "Chassis",
+              "translateFrame": [
+                { "duration": 9, "x": 0.0, "curve": [0.45, 0.0, 0.55, 1.0] },
+                { "duration": 7, "x": 0.7, "curve": [0.16, 0.92, 0.28, 1.0] },
+                { "duration": 16, "x": -4.2, "curve": [0.34, 1.56, 0.64, 1.0] },
+                { "duration": 0, "x": 0.0 }
+              ],
+              "rotateFrame": [
+                { "duration": 9, "rotate": 0.0, "curve": [0.45, 0.0, 0.55, 1.0] },
+                { "duration": 7, "rotate": 1.2, "curve": [0.16, 0.92, 0.28, 1.0] },
+                { "duration": 16, "rotate": -4.5, "curve": [0.34, 1.56, 0.64, 1.0] },
+                { "duration": 0, "rotate": 0.0 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Building",
+      "frameRate": 60,
+      "bone": [
+        { "name": "BuildingBase" },
+        { "name": "BannerFlag", "parent": "BuildingBase" },
+        { "name": "WindmillOrCrystal", "parent": "BuildingBase" },
+        { "name": "ChimneySmoke", "parent": "BuildingBase" }
+      ],
+      "animation": [
+        {
+          "name": "IdleBreathe",
+          "duration": 90,
+          "playTimes": 0,
+          "fadeInTime": 0.14,
+          "bone": [
+            {
+              "name": "BannerFlag",
+              "rotateFrame": [
+                { "duration": 30, "rotate": -9.5, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 30, "rotate": 10.5, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 30, "rotate": -5.0, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "rotate": -9.5 }
+              ],
+              "scaleFrame": [
+                { "duration": 45, "x": 0.90, "y": 1.04, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 45, "x": 1.12, "y": 0.97, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "x": 0.90, "y": 1.04 }
+              ]
+            },
+            {
+              "name": "WindmillOrCrystal",
+              "translateFrame": [
+                { "duration": 45, "y": -4.5, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 45, "y": 4.5, "curve": [0.42, 0.0, 0.58, 1.0] },
+                { "duration": 0, "y": -4.5 }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

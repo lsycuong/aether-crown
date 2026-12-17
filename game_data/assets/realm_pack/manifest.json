@@ -1,0 +1,67 @@
+{
+  "packName": "realm_pack",
+  "packVersion": "1.0.0",
+  "generatedAtUtc": "2026-12-02T16:11:39.403Z",
+  "world": {
+    "mapsCount": 121,
+    "tilesetsCount": 17,
+    "backgroundsCount": 24,
+    "propsCount": 363,
+    "weatherPresetsCount": 5,
+    "monstersCount": 220,
+    "bossesCount": 36,
+    "npcsCount": 86,
+    "pngCount": 751,
+    "jsonCount": 184,
+    "entryFiles": [
+      "maps/maps_index.json",
+      "maps/tiles/tilesets.json",
+      "maps/bg/backgrounds.json",
+      "objects/table_item.json",
+      "ambient/weather_presets.json",
+      "ambient/ambient.json",
+      "monsters/monsters.json",
+      "monsters/monster_effects.json",
+      "npcs/npcs.json"
+    ]
+  },
+  "characters": {
+    "classesCount": 5,
+    "partsLegCount": 81,
+    "partsBodyCount": 81,
+    "partsHeadCount": 84,
+    "partsHatCount": 67,
+    "skinsCount": 26,
+    "weaponsCount": 43,
+    "splashesCount": 5,
+    "classSkillsCount": 48,
+    "clanSkillsCount": 8,
+    "buffsCount": 29,
+    "mountsCount": 9,
+    "dragonsCount": 1,
+    "thanThusCount": 5,
+    "petsCount": 42,
+    "iconSheetsCount": 4,
+    "pngCount": 1530,
+    "jsonCount": 646,
+    "entryFiles": [
+      "char/classes.json",
+      "char/parts_index.json",
+      "char/skins/skins.json",
+      "weapons/weapons.json",
+      "weapons/splashes.json",
+      "skills/skills.json",
+      "skills/buffs.json",
+      "skills/arrows/arrows.json",
+      "skills/effects/effects.json",
+      "mounts/mounts.json",
+      "pets/pets.json",
+      "icons/icons.json"
+    ]
+  },
+  "totals": {
+    "totalPngs": 2281,
+    "totalJsons": 831,
+    "rawArtifactsCount": 0
+  }
+}

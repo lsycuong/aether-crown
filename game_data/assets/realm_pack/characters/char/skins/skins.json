@@ -1,0 +1,330 @@
+{
+  "skins": [
+    {
+      "skinId": "coat_0",
+      "category": "coat",
+      "name": "Áo choàng 0",
+      "styleId": 0,
+      "imageFile": "char/skins/coat_0.png",
+      "imageWidth": 138,
+      "imageHeight": 43,
+      "partMetaFile": "char/skins/coat_0.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "coat_1",
+      "category": "coat",
+      "name": "Áo choàng 1",
+      "styleId": 1,
+      "imageFile": "char/skins/coat_1.png",
+      "imageWidth": 138,
+      "imageHeight": 43,
+      "partMetaFile": "char/skins/coat_1.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "coat_2",
+      "category": "coat",
+      "name": "Áo choàng 2",
+      "styleId": 2,
+      "imageFile": "char/skins/coat_2.png",
+      "imageWidth": 144,
+      "imageHeight": 43,
+      "partMetaFile": "char/skins/coat_2.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "coat_3",
+      "category": "coat",
+      "name": "Áo choàng 3",
+      "styleId": 3,
+      "imageFile": "char/skins/coat_3.png",
+      "imageWidth": 144,
+      "imageHeight": 43,
+      "partMetaFile": "char/skins/coat_3.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "coat_4",
+      "category": "coat",
+      "name": "Áo choàng 4",
+      "styleId": 4,
+      "imageFile": "char/skins/coat_4.png",
+      "imageWidth": 144,
+      "imageHeight": 44,
+      "partMetaFile": "char/skins/coat_4.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "coat_5",
+      "category": "coat",
+      "name": "Áo choàng 5",
+      "styleId": 5,
+      "imageFile": "char/skins/coat_5.png",
+      "imageWidth": 144,
+      "imageHeight": 44,
+      "partMetaFile": "char/skins/coat_5.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "coat_6",
+      "category": "coat",
+      "name": "Áo choàng 6",
+      "styleId": 6,
+      "imageFile": "char/skins/coat_6.png",
+      "imageWidth": 137,
+      "imageHeight": 44,
+      "partMetaFile": "char/skins/coat_6.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "coat_7",
+      "category": "coat",
+      "name": "Áo choàng 7",
+      "styleId": 7,
+      "imageFile": "char/skins/coat_7.png",
+      "imageWidth": 137,
+      "imageHeight": 44,
+      "partMetaFile": "char/skins/coat_7.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "coat_8",
+      "category": "coat",
+      "name": "Áo choàng 8",
+      "styleId": 8,
+      "imageFile": "char/skins/coat_8.png",
+      "imageWidth": 149,
+      "imageHeight": 44,
+      "partMetaFile": "char/skins/coat_8.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "coat_9",
+      "category": "coat",
+      "name": "Áo choàng 9",
+      "styleId": 9,
+      "imageFile": "char/skins/coat_9.png",
+      "imageWidth": 149,
+      "imageHeight": 44,
+      "partMetaFile": "char/skins/coat_9.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "coat_10",
+      "category": "coat",
+      "name": "Áo choàng 10",
+      "styleId": 10,
+      "imageFile": "char/skins/coat_10.png",
+      "imageWidth": 149,
+      "imageHeight": 43,
+      "partMetaFile": "char/skins/coat_10.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "coat_11",
+      "category": "coat",
+      "name": "Áo choàng 11",
+      "styleId": 11,
+      "imageFile": "char/skins/coat_11.png",
+      "imageWidth": 149,
+      "imageHeight": 43,
+      "partMetaFile": "char/skins/coat_11.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "coat_12",
+      "category": "coat",
+      "name": "Áo choàng 12",
+      "styleId": 12,
+      "imageFile": "char/skins/coat_12.png",
+      "imageWidth": 152,
+      "imageHeight": 43,
+      "partMetaFile": "char/skins/coat_12.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "coat_13",
+      "category": "coat",
+      "name": "Áo choàng 13",
+      "styleId": 13,
+      "imageFile": "char/skins/coat_13.png",
+      "imageWidth": 152,
+      "imageHeight": 43,
+      "partMetaFile": "char/skins/coat_13.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "coat_14",
+      "category": "coat",
+      "name": "Áo choàng 14",
+      "styleId": 14,
+      "imageFile": "char/skins/coat_14.png",
+      "imageWidth": 144,
+      "imageHeight": 43,
+      "partMetaFile": "char/skins/coat_14.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "coat_15",
+      "category": "coat",
+      "name": "Áo choàng 15",
+      "styleId": 15,
+      "imageFile": "char/skins/coat_15.png",
+      "imageWidth": 155,
+      "imageHeight": 44,
+      "partMetaFile": "char/skins/coat_15.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "flag_0",
+      "category": "flag",
+      "name": "Cờ hiệu 0",
+      "styleId": 0,
+      "imageFile": "char/skins/flag_0.png",
+      "imageWidth": 63,
+      "imageHeight": 23,
+      "partMetaFile": "char/skins/flag_0.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "flag_1",
+      "category": "flag",
+      "name": "Cờ hiệu 1",
+      "styleId": 1,
+      "imageFile": "char/skins/flag_1.png",
+      "imageWidth": 63,
+      "imageHeight": 23,
+      "partMetaFile": "char/skins/flag_1.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "flag_2",
+      "category": "flag",
+      "name": "Cờ hiệu 2",
+      "styleId": 2,
+      "imageFile": "char/skins/flag_2.png",
+      "imageWidth": 63,
+      "imageHeight": 23,
+      "partMetaFile": "char/skins/flag_2.json",
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "ph_bo_xuong",
+      "category": "phi_phong",
+      "name": "Bộ Xương",
+      "styleId": 0,
+      "imageFile": "char/skins/ph/bo_xuong/sheet_0.png",
+      "imageWidth": 33,
+      "imageHeight": 288,
+      "partMetaFile": null,
+      "extraImageFiles": [],
+      "gender": 0
+    },
+    {
+      "skinId": "ph_phbang",
+      "category": "phi_phong",
+      "name": "Phượng Hoàng Băng",
+      "styleId": 1,
+      "imageFile": "char/skins/ph/phbang/frame_0.png",
+      "imageWidth": 607,
+      "imageHeight": 45,
+      "partMetaFile": null,
+      "extraImageFiles": [
+        "char/skins/ph/phbang/frame_1.png"
+      ],
+      "gender": 0
+    },
+    {
+      "skinId": "ph_phlua",
+      "category": "phi_phong",
+      "name": "Phượng Hoàng Lửa",
+      "styleId": 2,
+      "imageFile": "char/skins/ph/phlua/frame_0.png",
+      "imageWidth": 607,
+      "imageHeight": 45,
+      "partMetaFile": null,
+      "extraImageFiles": [
+        "char/skins/ph/phlua/frame_1.png",
+        "char/skins/ph/phlua/base.png"
+      ],
+      "gender": 0
+    },
+    {
+      "skinId": "ph_phlua7mau",
+      "category": "phi_phong",
+      "name": "Phượng Hoàng Lửa 7 Màu",
+      "styleId": 3,
+      "imageFile": "char/skins/ph/phlua7mau/frame_0.png",
+      "imageWidth": 607,
+      "imageHeight": 45,
+      "partMetaFile": null,
+      "extraImageFiles": [
+        "char/skins/ph/phlua7mau/frame_1.png",
+        "char/skins/ph/phlua7mau/base.png"
+      ],
+      "gender": 0
+    },
+    {
+      "skinId": "ph_phmoc",
+      "category": "phi_phong",
+      "name": "Phượng Hoàng Mộc",
+      "styleId": 4,
+      "imageFile": "char/skins/ph/phmoc/frame_0.png",
+      "imageWidth": 607,
+      "imageHeight": 45,
+      "partMetaFile": null,
+      "extraImageFiles": [
+        "char/skins/ph/phmoc/frame_1.png"
+      ],
+      "gender": 0
+    },
+    {
+      "skinId": "ph_phtho",
+      "category": "phi_phong",
+      "name": "Phượng Hoàng Thổ",
+      "styleId": 5,
+      "imageFile": "char/skins/ph/phtho/frame_0.png",
+      "imageWidth": 607,
+      "imageHeight": 45,
+      "partMetaFile": null,
+      "extraImageFiles": [
+        "char/skins/ph/phtho/frame_1.png"
+      ],
+      "gender": 0
+    },
+    {
+      "skinId": "ph_phvang",
+      "category": "phi_phong",
+      "name": "Phượng Hoàng Vàng",
+      "styleId": 6,
+      "imageFile": "char/skins/ph/phvang/frame_0.png",
+      "imageWidth": 607,
+      "imageHeight": 45,
+      "partMetaFile": null,
+      "extraImageFiles": [
+        "char/skins/ph/phvang/frame_1.png"
+      ],
+      "gender": 0
+    }
+  ]
+}

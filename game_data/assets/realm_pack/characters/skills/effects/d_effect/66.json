@@ -1,0 +1,149 @@
+{
+  "id": "66",
+  "format": "DataSkillEff",
+  "imageFile": "skills/effects/d_effect/66.png",
+  "imageWidth": 33,
+  "imageHeight": 40,
+  "smallImages": [
+    {
+      "id": 0,
+      "x": 0,
+      "y": 0,
+      "w": 21,
+      "h": 40
+    },
+    {
+      "id": 1,
+      "x": 21,
+      "y": 0,
+      "w": 12,
+      "h": 40
+    }
+  ],
+  "frames": [
+    [
+      {
+        "dx": -9,
+        "dy": -40,
+        "smallId": 0,
+        "flip": 0,
+        "onTop": 1
+      }
+    ],
+    [
+      {
+        "dx": -9,
+        "dy": -39,
+        "smallId": 0,
+        "flip": 0,
+        "onTop": 1
+      }
+    ],
+    [
+      {
+        "dx": -9,
+        "dy": -40,
+        "smallId": 0,
+        "flip": 0,
+        "onTop": 1
+      }
+    ],
+    [
+      {
+        "dx": -9,
+        "dy": -40,
+        "smallId": 0,
+        "flip": 0,
+        "onTop": 1
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "dx": -12,
+        "dy": -39,
+        "smallId": 0,
+        "flip": 1,
+        "onTop": 0
+      }
+    ],
+    [
+      {
+        "dx": -12,
+        "dy": -38,
+        "smallId": 0,
+        "flip": 1,
+        "onTop": 0
+      }
+    ],
+    [
+      {
+        "dx": -12,
+        "dy": -39,
+        "smallId": 0,
+        "flip": 1,
+        "onTop": 0
+      }
+    ],
+    [
+      {
+        "dx": -12,
+        "dy": -39,
+        "smallId": 0,
+        "flip": 1,
+        "onTop": 0
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "dx": 0,
+        "dy": -41,
+        "smallId": 1,
+        "flip": 0,
+        "onTop": 1
+      }
+    ],
+    [
+      {
+        "dx": 0,
+        "dy": -40,
+        "smallId": 1,
+        "flip": 0,
+        "onTop": 1
+      }
+    ],
+    [
+      {
+        "dx": 0,
+        "dy": -41,
+        "smallId": 1,
+        "flip": 0,
+        "onTop": 1
+      }
+    ],
+    [
+      {
+        "dx": 0,
+        "dy": -41,
+        "smallId": 1,
+        "flip": 0,
+        "onTop": 1
+      }
+    ],
+    [],
+    []
+  ],
+  "sequence": [
+    12,
+    12,
+    12,
+    13,
+    13,
+    13
+  ],
+  "indexStartSkill": 0,
+  "frameChar": []
+}

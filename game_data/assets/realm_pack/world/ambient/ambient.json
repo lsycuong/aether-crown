@@ -1,0 +1,99 @@
+{
+  "weatherPresets": [
+    {
+      "typeId": 1,
+      "name": "leaf",
+      "spriteFile": "efleaf.png",
+      "densityDivisor": 3
+    },
+    {
+      "typeId": 2,
+      "name": "snow",
+      "spriteFile": "efsnow.png",
+      "densityDivisor": 2
+    },
+    {
+      "typeId": 3,
+      "name": "flower",
+      "spriteFile": "efhoa.png",
+      "densityDivisor": 1
+    },
+    {
+      "typeId": 4,
+      "name": "rain",
+      "spriteFile": null,
+      "densityDivisor": 12
+    },
+    {
+      "typeId": 5,
+      "name": "storm",
+      "spriteFile": null,
+      "densityDivisor": 1
+    }
+  ],
+  "sprites": [
+    {
+      "file": "efsnow.png",
+      "width": 7,
+      "height": 42
+    },
+    {
+      "file": "efhoa.png",
+      "width": 10,
+      "height": 40
+    },
+    {
+      "file": "efleaf.png",
+      "width": 16,
+      "height": 40
+    },
+    {
+      "file": "wm.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "file": "eff_inmap0.png",
+      "width": 16,
+      "height": 32
+    }
+  ],
+  "jarEffects": [
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58
+  ],
+  "serverMapEffects": [
+    59,
+    60,
+    61,
+    64,
+    66,
+    68,
+    70,
+    71,
+    76,
+    83,
+    87,
+    94,
+    96,
+    97,
+    98,
+    100,
+    105,
+    109,
+    110,
+    112,
+    113,
+    115,
+    116,
+    121,
+    136
+  ]
+}

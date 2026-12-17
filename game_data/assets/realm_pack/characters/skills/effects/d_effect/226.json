@@ -1,0 +1,147 @@
+{
+  "id": "226",
+  "format": "DataSkillEff",
+  "imageFile": "skills/effects/d_effect/226.png",
+  "imageWidth": 21,
+  "imageHeight": 69,
+  "smallImages": [
+    {
+      "id": 0,
+      "x": 0,
+      "y": 0,
+      "w": 21,
+      "h": 24
+    },
+    {
+      "id": 1,
+      "x": 0,
+      "y": 67,
+      "w": 7,
+      "h": 2
+    },
+    {
+      "id": 2,
+      "x": 0,
+      "y": 24,
+      "w": 21,
+      "h": 21
+    },
+    {
+      "id": 3,
+      "x": 7,
+      "y": 67,
+      "w": 10,
+      "h": 2
+    },
+    {
+      "id": 4,
+      "x": 0,
+      "y": 45,
+      "w": 21,
+      "h": 15
+    },
+    {
+      "id": 5,
+      "x": 0,
+      "y": 60,
+      "w": 20,
+      "h": 7
+    },
+    {
+      "id": 6,
+      "x": 17,
+      "y": 67,
+      "w": 4,
+      "h": 2
+    }
+  ],
+  "frames": [
+    [
+      {
+        "dx": -9,
+        "dy": -17,
+        "smallId": 0,
+        "flip": 0,
+        "onTop": 0
+      },
+      {
+        "dx": 3,
+        "dy": -18,
+        "smallId": 1,
+        "flip": 0,
+        "onTop": 1
+      }
+    ],
+    [
+      {
+        "dx": -9,
+        "dy": -15,
+        "smallId": 2,
+        "flip": 0,
+        "onTop": 0
+      },
+      {
+        "dx": -5,
+        "dy": -17,
+        "smallId": 3,
+        "flip": 0,
+        "onTop": 1
+      }
+    ],
+    [
+      {
+        "dx": -9,
+        "dy": -9,
+        "smallId": 4,
+        "flip": 0,
+        "onTop": 0
+      },
+      {
+        "dx": -6,
+        "dy": -3,
+        "smallId": 3,
+        "flip": 0,
+        "onTop": 0
+      }
+    ],
+    [
+      {
+        "dx": -10,
+        "dy": -4,
+        "smallId": 5,
+        "flip": 0,
+        "onTop": 0
+      },
+      {
+        "dx": -4,
+        "dy": -4,
+        "smallId": 6,
+        "flip": 0,
+        "onTop": 1
+      },
+      {
+        "dx": -1,
+        "dy": 2,
+        "smallId": 6,
+        "flip": 0,
+        "onTop": 0
+      }
+    ]
+  ],
+  "sequence": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3
+  ],
+  "indexStartSkill": 0,
+  "frameChar": []
+}

@@ -1,0 +1,59 @@
+{
+  "cellSize": 128,
+  "cols": 4,
+  "rows": 4,
+  "cells": {
+    "MainHallLv1": {
+      "col": 0,
+      "row": 0
+    },
+    "MainHallLv2": {
+      "col": 1,
+      "row": 0
+    },
+    "MainHallLv3": {
+      "col": 2,
+      "row": 0
+    },
+    "MainHallLv4": {
+      "col": 3,
+      "row": 0
+    },
+    "MainHallLv5": {
+      "col": 0,
+      "row": 1
+    },
+    "MainHallLv6": {
+      "col": 1,
+      "row": 1
+    },
+    "MainHallLv7": {
+      "col": 2,
+      "row": 1
+    },
+    "MainHallLv8": {
+      "col": 3,
+      "row": 1
+    },
+    "MainHallLv9": {
+      "col": 0,
+      "row": 2
+    },
+    "MainHallLv10": {
+      "col": 1,
+      "row": 2
+    },
+    "WardTowerT1": {
+      "col": 2,
+      "row": 2
+    },
+    "WardTowerT2": {
+      "col": 3,
+      "row": 2
+    },
+    "WardTowerT3": {
+      "col": 0,
+      "row": 3
+    }
+  }
+}

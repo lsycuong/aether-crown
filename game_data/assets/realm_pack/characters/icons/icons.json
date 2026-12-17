@@ -1,0 +1,44 @@
+{
+  "sheets": [
+    {
+      "id": "icon_main",
+      "imageFile": "icons/icon.png",
+      "imageWidth": 32,
+      "imageHeight": 32,
+      "cellWidth": 16,
+      "cellHeight": 16,
+      "cols": 2,
+      "rows": 2
+    },
+    {
+      "id": "item_icon_giap",
+      "imageFile": "icons/item_icon_giap.png",
+      "imageWidth": 64,
+      "imageHeight": 1264,
+      "cellWidth": 16,
+      "cellHeight": 16,
+      "cols": 4,
+      "rows": 79
+    },
+    {
+      "id": "item_icon_giap_1",
+      "imageFile": "icons/item_icon_giap_1.png",
+      "imageWidth": 32,
+      "imageHeight": 1824,
+      "cellWidth": 16,
+      "cellHeight": 16,
+      "cols": 2,
+      "rows": 114
+    },
+    {
+      "id": "item_icon_giap_old",
+      "imageFile": "icons/item_icon_giap_old.png",
+      "imageWidth": 32,
+      "imageHeight": 1264,
+      "cellWidth": 16,
+      "cellHeight": 16,
+      "cols": 2,
+      "rows": 79
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "typeId": 1,
+    "name": "leaf",
+    "spriteFile": "efleaf.png",
+    "densityDivisor": 3
+  },
+  {
+    "typeId": 2,
+    "name": "snow",
+    "spriteFile": "efsnow.png",
+    "densityDivisor": 2
+  },
+  {
+    "typeId": 3,
+    "name": "flower",
+    "spriteFile": "efhoa.png",
+    "densityDivisor": 1
+  },
+  {
+    "typeId": 4,
+    "name": "rain",
+    "spriteFile": null,
+    "densityDivisor": 12
+  },
+  {
+    "typeId": 5,
+    "name": "storm",
+    "spriteFile": null,
+    "densityDivisor": 1
+  }
+]

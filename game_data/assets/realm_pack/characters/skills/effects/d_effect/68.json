@@ -1,0 +1,32 @@
+{
+  "id": "68",
+  "format": "DataSkillEff",
+  "imageFile": "skills/effects/d_effect/68.png",
+  "imageWidth": 47,
+  "imageHeight": 17,
+  "smallImages": [
+    {
+      "id": 0,
+      "x": 0,
+      "y": 0,
+      "w": 47,
+      "h": 17
+    }
+  ],
+  "frames": [
+    [
+      {
+        "dx": -24,
+        "dy": -57,
+        "smallId": 0,
+        "flip": 0,
+        "onTop": 0
+      }
+    ]
+  ],
+  "sequence": [
+    0
+  ],
+  "indexStartSkill": 0,
+  "frameChar": []
+}

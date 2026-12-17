@@ -1,0 +1,12 @@
+{
+  "totalMonsters": 220,
+  "totalBosses": 36,
+  "mobPngCount": 198,
+  "missingPngCount": 22,
+  "effectSheetCount": 89,
+  "partEffectCount": 34,
+  "shadowFiles": [
+    "shadow.png",
+    "shadow1.png"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "tilesetId": 9,
+  "tileSize": 24,
+  "walkableMaxExclusive": 19,
+  "waterMinInclusive": 127,
+  "animWaterMinInclusive": 19,
+  "animWaterMaxExclusive": 26,
+  "waterfalls": [
+    {
+      "tileValue": 27,
+      "waterfallType": 0,
+      "spriteFile": "tilethac0.png"
+    },
+    {
+      "tileValue": 28,
+      "waterfallType": 1,
+      "spriteFile": "tilethac1.png"
+    },
+    {
+      "tileValue": 29,
+      "waterfallType": 2,
+      "spriteFile": "tilethac2.png"
+    },
+    {
+      "tileValue": 30,
+      "waterfallType": 3,
+      "spriteFile": "tilethac3.png"
+    },
+    {
+      "tileValue": 31,
+      "waterfallType": 4,
+      "spriteFile": "tilethac4.png"
+    }
+  ],
+  "rawBytes": [
+    255,
+    31
+  ],
+  "tilesetFile": "tile9.png",
+  "waterTilesetFile": "tilewater9.png"
+}

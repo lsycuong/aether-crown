@@ -1,0 +1,3919 @@
+{
+  "weapons": [
+    {
+      "weaponId": "kiem_0",
+      "classId": 0,
+      "classKey": "kiem",
+      "name": "Kiếm kiểu 0",
+      "styleId": 0,
+      "weaponType": 3,
+      "colorFiles": [
+        "weapons/hand/kiem/style_0_color_0.png",
+        "weapons/hand/kiem/style_0_color_1.png",
+        "weapons/hand/kiem/style_0_color_2.png",
+        "weapons/hand/kiem/style_0_color_3.png",
+        "weapons/hand/kiem/style_0_color_4.png",
+        "weapons/hand/kiem/style_0_color_5.png",
+        "weapons/hand/kiem/style_0_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/30/color_0.png",
+        "weapons/avatar/30/color_1.png",
+        "weapons/avatar/30/color_2.png",
+        "weapons/avatar/30/color_3.png",
+        "weapons/avatar/30/color_4.png",
+        "weapons/avatar/30/color_5.png",
+        "weapons/avatar/30/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -26,
+        "dy": -60
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 0,
+          "srcW": 21,
+          "srcH": 21,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 0,
+          "srcW": 21,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 21,
+          "srcW": 11,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": -6,
+          "dy": 1,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 21,
+          "srcW": 11,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 7,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -15,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": -10
+        },
+        {
+          "dir": 3,
+          "dx": -12,
+          "dy": -1
+        }
+      ]
+    },
+    {
+      "weaponId": "kiem_1",
+      "classId": 0,
+      "classKey": "kiem",
+      "name": "Kiếm kiểu 1",
+      "styleId": 1,
+      "weaponType": 3,
+      "colorFiles": [
+        "weapons/hand/kiem/style_1_color_0.png",
+        "weapons/hand/kiem/style_1_color_1.png",
+        "weapons/hand/kiem/style_1_color_2.png",
+        "weapons/hand/kiem/style_1_color_3.png",
+        "weapons/hand/kiem/style_1_color_4.png",
+        "weapons/hand/kiem/style_1_color_5.png",
+        "weapons/hand/kiem/style_1_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/31/color_0.png",
+        "weapons/avatar/31/color_1.png",
+        "weapons/avatar/31/color_2.png",
+        "weapons/avatar/31/color_3.png",
+        "weapons/avatar/31/color_4.png",
+        "weapons/avatar/31/color_5.png",
+        "weapons/avatar/31/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -29,
+        "dy": -68
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 0,
+          "srcW": 21,
+          "srcH": 21,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 0,
+          "srcW": 21,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 21,
+          "srcW": 11,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": -6,
+          "dy": 1,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 21,
+          "srcW": 11,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 7,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -15,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": -10
+        },
+        {
+          "dir": 3,
+          "dx": -12,
+          "dy": -1
+        }
+      ]
+    },
+    {
+      "weaponId": "kiem_2",
+      "classId": 0,
+      "classKey": "kiem",
+      "name": "Kiếm kiểu 2",
+      "styleId": 2,
+      "weaponType": 3,
+      "colorFiles": [
+        "weapons/hand/kiem/style_2_color_0.png",
+        "weapons/hand/kiem/style_2_color_1.png",
+        "weapons/hand/kiem/style_2_color_2.png",
+        "weapons/hand/kiem/style_2_color_3.png",
+        "weapons/hand/kiem/style_2_color_4.png",
+        "weapons/hand/kiem/style_2_color_5.png",
+        "weapons/hand/kiem/style_2_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/32/color_0.png",
+        "weapons/avatar/32/color_1.png",
+        "weapons/avatar/32/color_2.png",
+        "weapons/avatar/32/color_3.png",
+        "weapons/avatar/32/color_4.png",
+        "weapons/avatar/32/color_5.png",
+        "weapons/avatar/32/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -29,
+        "dy": -69
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 0,
+          "srcW": 21,
+          "srcH": 21,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 0,
+          "srcW": 21,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 21,
+          "srcW": 11,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": -6,
+          "dy": 1,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 21,
+          "srcW": 11,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 7,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -15,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": -10
+        },
+        {
+          "dir": 3,
+          "dx": -12,
+          "dy": -1
+        }
+      ]
+    },
+    {
+      "weaponId": "kiem_3",
+      "classId": 0,
+      "classKey": "kiem",
+      "name": "Kiếm kiểu 3",
+      "styleId": 3,
+      "weaponType": 3,
+      "colorFiles": [
+        "weapons/hand/kiem/style_3_color_0.png",
+        "weapons/hand/kiem/style_3_color_1.png",
+        "weapons/hand/kiem/style_3_color_2.png",
+        "weapons/hand/kiem/style_3_color_3.png",
+        "weapons/hand/kiem/style_3_color_4.png",
+        "weapons/hand/kiem/style_3_color_5.png",
+        "weapons/hand/kiem/style_3_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/33/color_0.png",
+        "weapons/avatar/33/color_1.png",
+        "weapons/avatar/33/color_2.png",
+        "weapons/avatar/33/color_3.png",
+        "weapons/avatar/33/color_4.png",
+        "weapons/avatar/33/color_5.png",
+        "weapons/avatar/33/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -30,
+        "dy": -74
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 0,
+          "srcW": 21,
+          "srcH": 21,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 0,
+          "srcW": 21,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 21,
+          "srcW": 11,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": -6,
+          "dy": 1,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 21,
+          "srcW": 11,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 7,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -15,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": -10
+        },
+        {
+          "dir": 3,
+          "dx": -12,
+          "dy": -1
+        }
+      ]
+    },
+    {
+      "weaponId": "kiem_4",
+      "classId": 0,
+      "classKey": "kiem",
+      "name": "Kiếm kiểu 4",
+      "styleId": 4,
+      "weaponType": 3,
+      "colorFiles": [
+        "weapons/hand/kiem/style_4_color_0.png",
+        "weapons/hand/kiem/style_4_color_1.png",
+        "weapons/hand/kiem/style_4_color_2.png",
+        "weapons/hand/kiem/style_4_color_3.png",
+        "weapons/hand/kiem/style_4_color_4.png",
+        "weapons/hand/kiem/style_4_color_5.png",
+        "weapons/hand/kiem/style_4_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/34/color_0.png",
+        "weapons/avatar/34/color_1.png",
+        "weapons/avatar/34/color_2.png",
+        "weapons/avatar/34/color_3.png",
+        "weapons/avatar/34/color_4.png",
+        "weapons/avatar/34/color_5.png",
+        "weapons/avatar/34/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -29,
+        "dy": -69
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 0,
+          "srcW": 21,
+          "srcH": 21,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 0,
+          "srcW": 21,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 21,
+          "srcW": 11,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": -6,
+          "dy": 1,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 21,
+          "srcW": 11,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 7,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -15,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": -10
+        },
+        {
+          "dir": 3,
+          "dx": -12,
+          "dy": -1
+        }
+      ]
+    },
+    {
+      "weaponId": "kiem_5",
+      "classId": 0,
+      "classKey": "kiem",
+      "name": "Kiếm kiểu 5",
+      "styleId": 5,
+      "weaponType": 3,
+      "colorFiles": [
+        "weapons/hand/kiem/style_5_color_0.png",
+        "weapons/hand/kiem/style_5_color_1.png",
+        "weapons/hand/kiem/style_5_color_2.png",
+        "weapons/hand/kiem/style_5_color_3.png",
+        "weapons/hand/kiem/style_5_color_4.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/35/color_0.png",
+        "weapons/avatar/35/color_1.png",
+        "weapons/avatar/35/color_2.png",
+        "weapons/avatar/35/color_3.png",
+        "weapons/avatar/35/color_4.png"
+      ],
+      "avatarOffset": {
+        "dx": -35,
+        "dy": -77
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 0,
+          "srcW": 21,
+          "srcH": 21,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 0,
+          "srcW": 21,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 21,
+          "srcW": 11,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": -6,
+          "dy": 1,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 21,
+          "srcW": 11,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 7,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -15,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": -10
+        },
+        {
+          "dir": 3,
+          "dx": -12,
+          "dy": -1
+        }
+      ]
+    },
+    {
+      "weaponId": "kiem_6",
+      "classId": 0,
+      "classKey": "kiem",
+      "name": "Kiếm kiểu 6",
+      "styleId": 6,
+      "weaponType": 3,
+      "colorFiles": [
+        "weapons/hand/kiem/style_6_color_0.png",
+        "weapons/hand/kiem/style_6_color_1.png",
+        "weapons/hand/kiem/style_6_color_2.png",
+        "weapons/hand/kiem/style_6_color_3.png",
+        "weapons/hand/kiem/style_6_color_4.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/36/color_0.png",
+        "weapons/avatar/36/color_1.png",
+        "weapons/avatar/36/color_2.png",
+        "weapons/avatar/36/color_3.png",
+        "weapons/avatar/36/color_4.png",
+        "weapons/avatar/36/color_5.png",
+        "weapons/avatar/36/color_6.png",
+        "weapons/avatar/36/color_7.png",
+        "weapons/avatar/36/color_8.png",
+        "weapons/avatar/36/color_9.png"
+      ],
+      "avatarOffset": {
+        "dx": -27,
+        "dy": -79
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 21,
+          "flipMode": 2,
+          "dx": 6,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": 2,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 29,
+          "srcW": 5,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 1,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 14,
+          "srcW": 15,
+          "srcH": 21,
+          "flipMode": 0,
+          "dx": 1,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 7,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -15,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": -10
+        },
+        {
+          "dir": 3,
+          "dx": -12,
+          "dy": -1
+        }
+      ]
+    },
+    {
+      "weaponId": "daidao_0",
+      "classId": 1,
+      "classKey": "daidao",
+      "name": "Đại Đao kiểu 0",
+      "styleId": 0,
+      "weaponType": 4,
+      "colorFiles": [
+        "weapons/hand/daidao/style_0_color_0.png",
+        "weapons/hand/daidao/style_0_color_1.png",
+        "weapons/hand/daidao/style_0_color_2.png",
+        "weapons/hand/daidao/style_0_color_3.png",
+        "weapons/hand/daidao/style_0_color_4.png",
+        "weapons/hand/daidao/style_0_color_5.png",
+        "weapons/hand/daidao/style_0_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/40/color_0.png",
+        "weapons/avatar/40/color_1.png",
+        "weapons/avatar/40/color_2.png",
+        "weapons/avatar/40/color_3.png",
+        "weapons/avatar/40/color_4.png",
+        "weapons/avatar/40/color_5.png",
+        "weapons/avatar/40/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -24,
+        "dy": -69
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 12,
+          "srcW": 19,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 1,
+          "srcX": 12,
+          "srcW": 19,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 9,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": -5,
+          "dy": -3,
+          "fixY": -1
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 11,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 6,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -14,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": -4,
+          "dy": -15
+        },
+        {
+          "dir": 3,
+          "dx": -1,
+          "dy": -11
+        }
+      ]
+    },
+    {
+      "weaponId": "daidao_1",
+      "classId": 1,
+      "classKey": "daidao",
+      "name": "Đại Đao kiểu 1",
+      "styleId": 1,
+      "weaponType": 4,
+      "colorFiles": [
+        "weapons/hand/daidao/style_1_color_0.png",
+        "weapons/hand/daidao/style_1_color_1.png",
+        "weapons/hand/daidao/style_1_color_2.png",
+        "weapons/hand/daidao/style_1_color_3.png",
+        "weapons/hand/daidao/style_1_color_4.png",
+        "weapons/hand/daidao/style_1_color_5.png",
+        "weapons/hand/daidao/style_1_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/41/color_0.png",
+        "weapons/avatar/41/color_1.png",
+        "weapons/avatar/41/color_2.png",
+        "weapons/avatar/41/color_3.png",
+        "weapons/avatar/41/color_4.png",
+        "weapons/avatar/41/color_5.png",
+        "weapons/avatar/41/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -24,
+        "dy": -78
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 12,
+          "srcW": 19,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 1,
+          "srcX": 12,
+          "srcW": 19,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 9,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": -5,
+          "dy": -3,
+          "fixY": -1
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 11,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 6,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -14,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": -4,
+          "dy": -15
+        },
+        {
+          "dir": 3,
+          "dx": -1,
+          "dy": -11
+        }
+      ]
+    },
+    {
+      "weaponId": "daidao_2",
+      "classId": 1,
+      "classKey": "daidao",
+      "name": "Đại Đao kiểu 2",
+      "styleId": 2,
+      "weaponType": 4,
+      "colorFiles": [
+        "weapons/hand/daidao/style_2_color_0.png",
+        "weapons/hand/daidao/style_2_color_1.png",
+        "weapons/hand/daidao/style_2_color_2.png",
+        "weapons/hand/daidao/style_2_color_3.png",
+        "weapons/hand/daidao/style_2_color_4.png",
+        "weapons/hand/daidao/style_2_color_5.png",
+        "weapons/hand/daidao/style_2_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/42/color_0.png",
+        "weapons/avatar/42/color_1.png",
+        "weapons/avatar/42/color_2.png",
+        "weapons/avatar/42/color_3.png",
+        "weapons/avatar/42/color_4.png",
+        "weapons/avatar/42/color_5.png",
+        "weapons/avatar/42/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -24,
+        "dy": -82
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 12,
+          "srcW": 19,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 1,
+          "srcX": 12,
+          "srcW": 19,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 9,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": -5,
+          "dy": -3,
+          "fixY": -1
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 11,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 6,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -14,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": -4,
+          "dy": -15
+        },
+        {
+          "dir": 3,
+          "dx": -1,
+          "dy": -11
+        }
+      ]
+    },
+    {
+      "weaponId": "daidao_3",
+      "classId": 1,
+      "classKey": "daidao",
+      "name": "Đại Đao kiểu 3",
+      "styleId": 3,
+      "weaponType": 4,
+      "colorFiles": [
+        "weapons/hand/daidao/style_3_color_0.png",
+        "weapons/hand/daidao/style_3_color_1.png",
+        "weapons/hand/daidao/style_3_color_2.png",
+        "weapons/hand/daidao/style_3_color_3.png",
+        "weapons/hand/daidao/style_3_color_4.png",
+        "weapons/hand/daidao/style_3_color_5.png",
+        "weapons/hand/daidao/style_3_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/43/color_0.png",
+        "weapons/avatar/43/color_1.png",
+        "weapons/avatar/43/color_2.png",
+        "weapons/avatar/43/color_3.png",
+        "weapons/avatar/43/color_4.png",
+        "weapons/avatar/43/color_5.png",
+        "weapons/avatar/43/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -29,
+        "dy": -79
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 12,
+          "srcW": 19,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 1,
+          "srcX": 12,
+          "srcW": 19,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 9,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": -5,
+          "dy": -3,
+          "fixY": -1
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 11,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 6,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -14,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": -4,
+          "dy": -15
+        },
+        {
+          "dir": 3,
+          "dx": -1,
+          "dy": -11
+        }
+      ]
+    },
+    {
+      "weaponId": "daidao_4",
+      "classId": 1,
+      "classKey": "daidao",
+      "name": "Đại Đao kiểu 4",
+      "styleId": 4,
+      "weaponType": 4,
+      "colorFiles": [
+        "weapons/hand/daidao/style_4_color_0.png",
+        "weapons/hand/daidao/style_4_color_1.png",
+        "weapons/hand/daidao/style_4_color_2.png",
+        "weapons/hand/daidao/style_4_color_3.png",
+        "weapons/hand/daidao/style_4_color_4.png",
+        "weapons/hand/daidao/style_4_color_5.png",
+        "weapons/hand/daidao/style_4_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/44/color_0.png",
+        "weapons/avatar/44/color_1.png",
+        "weapons/avatar/44/color_2.png",
+        "weapons/avatar/44/color_3.png",
+        "weapons/avatar/44/color_4.png",
+        "weapons/avatar/44/color_5.png",
+        "weapons/avatar/44/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -30,
+        "dy": -85
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 12,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 1,
+          "srcX": 12,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": -7,
+          "dy": -3,
+          "fixY": -1
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 6,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -14,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": -4,
+          "dy": -15
+        },
+        {
+          "dir": 3,
+          "dx": -1,
+          "dy": -11
+        }
+      ]
+    },
+    {
+      "weaponId": "daidao_5",
+      "classId": 1,
+      "classKey": "daidao",
+      "name": "Đại Đao kiểu 5",
+      "styleId": 5,
+      "weaponType": 4,
+      "colorFiles": [
+        "weapons/hand/daidao/style_5_color_0.png",
+        "weapons/hand/daidao/style_5_color_1.png",
+        "weapons/hand/daidao/style_5_color_2.png",
+        "weapons/hand/daidao/style_5_color_3.png",
+        "weapons/hand/daidao/style_5_color_4.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/45/color_0.png",
+        "weapons/avatar/45/color_1.png",
+        "weapons/avatar/45/color_2.png",
+        "weapons/avatar/45/color_3.png",
+        "weapons/avatar/45/color_4.png"
+      ],
+      "avatarOffset": {
+        "dx": -28,
+        "dy": -79
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 12,
+          "srcW": 19,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 1,
+          "srcX": 12,
+          "srcW": 19,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 9,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": -5,
+          "dy": -3,
+          "fixY": -1
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 11,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 6,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -14,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": -4,
+          "dy": -15
+        },
+        {
+          "dir": 3,
+          "dx": -1,
+          "dy": -11
+        }
+      ]
+    },
+    {
+      "weaponId": "daidao_6",
+      "classId": 1,
+      "classKey": "daidao",
+      "name": "Đại Đao kiểu 6",
+      "styleId": 6,
+      "weaponType": 4,
+      "colorFiles": [
+        "weapons/hand/daidao/style_6_color_0.png",
+        "weapons/hand/daidao/style_6_color_1.png",
+        "weapons/hand/daidao/style_6_color_2.png",
+        "weapons/hand/daidao/style_6_color_3.png",
+        "weapons/hand/daidao/style_6_color_4.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/46/color_0.png",
+        "weapons/avatar/46/color_1.png",
+        "weapons/avatar/46/color_2.png",
+        "weapons/avatar/46/color_3.png",
+        "weapons/avatar/46/color_4.png",
+        "weapons/avatar/46/color_5.png",
+        "weapons/avatar/46/color_6.png",
+        "weapons/avatar/46/color_7.png",
+        "weapons/avatar/46/color_8.png",
+        "weapons/avatar/46/color_9.png"
+      ],
+      "avatarOffset": {
+        "dx": -27,
+        "dy": -87
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 1,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": -7,
+          "dy": -3,
+          "fixY": -1
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 6,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -14,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": -4,
+          "dy": -15
+        },
+        {
+          "dir": 3,
+          "dx": -1,
+          "dy": -11
+        }
+      ]
+    },
+    {
+      "weaponId": "daidao_7",
+      "classId": 1,
+      "classKey": "daidao",
+      "name": "Đại Đao kiểu 7",
+      "styleId": 7,
+      "weaponType": 4,
+      "colorFiles": [
+        "weapons/hand/daidao/style_7_color_0.png"
+      ],
+      "avatarFiles": [],
+      "avatarOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 1,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": -7,
+          "dy": -3,
+          "fixY": -1
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 6,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -14,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": -4,
+          "dy": -15
+        },
+        {
+          "dir": 3,
+          "dx": -1,
+          "dy": -11
+        }
+      ]
+    },
+    {
+      "weaponId": "daidao_8",
+      "classId": 1,
+      "classKey": "daidao",
+      "name": "Đại Đao kiểu 8",
+      "styleId": 8,
+      "weaponType": 4,
+      "colorFiles": [
+        "weapons/hand/daidao/style_8_color_0.png"
+      ],
+      "avatarFiles": [],
+      "avatarOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 1,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": -7,
+          "dy": -3,
+          "fixY": -1
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 6,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -14,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": -4,
+          "dy": -15
+        },
+        {
+          "dir": 3,
+          "dx": -1,
+          "dy": -11
+        }
+      ]
+    },
+    {
+      "weaponId": "daidao_9",
+      "classId": 1,
+      "classKey": "daidao",
+      "name": "Đại Đao kiểu 9",
+      "styleId": 9,
+      "weaponType": 4,
+      "colorFiles": [
+        "weapons/hand/daidao/style_9_color_0.png"
+      ],
+      "avatarFiles": [],
+      "avatarOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 1,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": -7,
+          "dy": -3,
+          "fixY": -1
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 6,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -14,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": -4,
+          "dy": -15
+        },
+        {
+          "dir": 3,
+          "dx": -1,
+          "dy": -11
+        }
+      ]
+    },
+    {
+      "weaponId": "daidao_10",
+      "classId": 1,
+      "classKey": "daidao",
+      "name": "Đại Đao kiểu 10",
+      "styleId": 10,
+      "weaponType": 4,
+      "colorFiles": [
+        "weapons/hand/daidao/style_10_color_0.png"
+      ],
+      "avatarFiles": [],
+      "avatarOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 1,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": -7,
+          "dy": -3,
+          "fixY": -1
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 6,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -14,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": -4,
+          "dy": -15
+        },
+        {
+          "dir": 3,
+          "dx": -1,
+          "dy": -11
+        }
+      ]
+    },
+    {
+      "weaponId": "daidao_11",
+      "classId": 1,
+      "classKey": "daidao",
+      "name": "Đại Đao kiểu 11",
+      "styleId": 11,
+      "weaponType": 4,
+      "colorFiles": [
+        "weapons/hand/daidao/style_11_color_0.png"
+      ],
+      "avatarFiles": [],
+      "avatarOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 1,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": -7,
+          "dy": -3,
+          "fixY": -1
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 6,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -14,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": -4,
+          "dy": -15
+        },
+        {
+          "dir": 3,
+          "dx": -1,
+          "dy": -11
+        }
+      ]
+    },
+    {
+      "weaponId": "daidao_12",
+      "classId": 1,
+      "classKey": "daidao",
+      "name": "Đại Đao kiểu 12",
+      "styleId": 12,
+      "weaponType": 4,
+      "colorFiles": [
+        "weapons/hand/daidao/style_12_color_0.png"
+      ],
+      "avatarFiles": [],
+      "avatarOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 1,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": -7,
+          "dy": -3,
+          "fixY": -1
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 6,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -14,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": -4,
+          "dy": -15
+        },
+        {
+          "dir": 3,
+          "dx": -1,
+          "dy": -11
+        }
+      ]
+    },
+    {
+      "weaponId": "daidao_13",
+      "classId": 1,
+      "classKey": "daidao",
+      "name": "Đại Đao kiểu 13",
+      "styleId": 13,
+      "weaponType": 4,
+      "colorFiles": [
+        "weapons/hand/daidao/style_13_color_0.png"
+      ],
+      "avatarFiles": [],
+      "avatarOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 1,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": -7,
+          "dy": -3,
+          "fixY": -1
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 6,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -14,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": -4,
+          "dy": -15
+        },
+        {
+          "dir": 3,
+          "dx": -1,
+          "dy": -11
+        }
+      ]
+    },
+    {
+      "weaponId": "daidao_14",
+      "classId": 1,
+      "classKey": "daidao",
+      "name": "Đại Đao kiểu 14",
+      "styleId": 14,
+      "weaponType": 4,
+      "colorFiles": [
+        "weapons/hand/daidao/style_14_color_0.png"
+      ],
+      "avatarFiles": [],
+      "avatarOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 1,
+          "srcX": 11,
+          "srcW": 20,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 2,
+          "dx": -7,
+          "dy": -3,
+          "fixY": -1
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 12,
+          "srcH": 40,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": -1
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 6,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -14,
+          "dy": -8
+        },
+        {
+          "dir": 2,
+          "dx": -4,
+          "dy": -15
+        },
+        {
+          "dir": 3,
+          "dx": -1,
+          "dy": -11
+        }
+      ]
+    },
+    {
+      "weaponId": "phapsu_0",
+      "classId": 2,
+      "classKey": "phapsu",
+      "name": "Đũa thần kiểu 0",
+      "styleId": 0,
+      "weaponType": 5,
+      "colorFiles": [
+        "weapons/hand/phapsu/style_0_color_0.png",
+        "weapons/hand/phapsu/style_0_color_1.png",
+        "weapons/hand/phapsu/style_0_color_2.png",
+        "weapons/hand/phapsu/style_0_color_3.png",
+        "weapons/hand/phapsu/style_0_color_4.png",
+        "weapons/hand/phapsu/style_0_color_5.png",
+        "weapons/hand/phapsu/style_0_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/50/color_0.png",
+        "weapons/avatar/50/color_1.png",
+        "weapons/avatar/50/color_2.png",
+        "weapons/avatar/50/color_3.png",
+        "weapons/avatar/50/color_4.png",
+        "weapons/avatar/50/color_5.png",
+        "weapons/avatar/50/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -22,
+        "dy": -44
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": -12,
+          "dy": -6
+        },
+        {
+          "dir": 1,
+          "dx": 3,
+          "dy": -6
+        },
+        {
+          "dir": 2,
+          "dx": 8,
+          "dy": -6
+        },
+        {
+          "dir": 3,
+          "dx": -12,
+          "dy": -6
+        }
+      ]
+    },
+    {
+      "weaponId": "phapsu_1",
+      "classId": 2,
+      "classKey": "phapsu",
+      "name": "Đũa thần kiểu 1",
+      "styleId": 1,
+      "weaponType": 5,
+      "colorFiles": [
+        "weapons/hand/phapsu/style_1_color_0.png",
+        "weapons/hand/phapsu/style_1_color_1.png",
+        "weapons/hand/phapsu/style_1_color_2.png",
+        "weapons/hand/phapsu/style_1_color_3.png",
+        "weapons/hand/phapsu/style_1_color_4.png",
+        "weapons/hand/phapsu/style_1_color_5.png",
+        "weapons/hand/phapsu/style_1_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/51/color_0.png",
+        "weapons/avatar/51/color_1.png",
+        "weapons/avatar/51/color_2.png",
+        "weapons/avatar/51/color_3.png",
+        "weapons/avatar/51/color_4.png",
+        "weapons/avatar/51/color_5.png",
+        "weapons/avatar/51/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -23,
+        "dy": -46
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": -12,
+          "dy": -6
+        },
+        {
+          "dir": 1,
+          "dx": 3,
+          "dy": -6
+        },
+        {
+          "dir": 2,
+          "dx": 8,
+          "dy": -6
+        },
+        {
+          "dir": 3,
+          "dx": -12,
+          "dy": -6
+        }
+      ]
+    },
+    {
+      "weaponId": "phapsu_2",
+      "classId": 2,
+      "classKey": "phapsu",
+      "name": "Đũa thần kiểu 2",
+      "styleId": 2,
+      "weaponType": 5,
+      "colorFiles": [
+        "weapons/hand/phapsu/style_2_color_0.png",
+        "weapons/hand/phapsu/style_2_color_1.png",
+        "weapons/hand/phapsu/style_2_color_2.png",
+        "weapons/hand/phapsu/style_2_color_3.png",
+        "weapons/hand/phapsu/style_2_color_4.png",
+        "weapons/hand/phapsu/style_2_color_5.png",
+        "weapons/hand/phapsu/style_2_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/52/color_0.png",
+        "weapons/avatar/52/color_1.png",
+        "weapons/avatar/52/color_2.png",
+        "weapons/avatar/52/color_3.png",
+        "weapons/avatar/52/color_4.png",
+        "weapons/avatar/52/color_5.png",
+        "weapons/avatar/52/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -26,
+        "dy": -52
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": -12,
+          "dy": -6
+        },
+        {
+          "dir": 1,
+          "dx": 3,
+          "dy": -6
+        },
+        {
+          "dir": 2,
+          "dx": 8,
+          "dy": -6
+        },
+        {
+          "dir": 3,
+          "dx": -12,
+          "dy": -6
+        }
+      ]
+    },
+    {
+      "weaponId": "phapsu_3",
+      "classId": 2,
+      "classKey": "phapsu",
+      "name": "Đũa thần kiểu 3",
+      "styleId": 3,
+      "weaponType": 5,
+      "colorFiles": [
+        "weapons/hand/phapsu/style_3_color_0.png",
+        "weapons/hand/phapsu/style_3_color_1.png",
+        "weapons/hand/phapsu/style_3_color_2.png",
+        "weapons/hand/phapsu/style_3_color_3.png",
+        "weapons/hand/phapsu/style_3_color_4.png",
+        "weapons/hand/phapsu/style_3_color_5.png",
+        "weapons/hand/phapsu/style_3_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/53/color_0.png",
+        "weapons/avatar/53/color_1.png",
+        "weapons/avatar/53/color_2.png",
+        "weapons/avatar/53/color_3.png",
+        "weapons/avatar/53/color_4.png",
+        "weapons/avatar/53/color_5.png",
+        "weapons/avatar/53/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -23,
+        "dy": -49
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": -12,
+          "dy": -6
+        },
+        {
+          "dir": 1,
+          "dx": 3,
+          "dy": -6
+        },
+        {
+          "dir": 2,
+          "dx": 8,
+          "dy": -6
+        },
+        {
+          "dir": 3,
+          "dx": -12,
+          "dy": -6
+        }
+      ]
+    },
+    {
+      "weaponId": "phapsu_4",
+      "classId": 2,
+      "classKey": "phapsu",
+      "name": "Đũa thần kiểu 4",
+      "styleId": 4,
+      "weaponType": 5,
+      "colorFiles": [
+        "weapons/hand/phapsu/style_4_color_0.png",
+        "weapons/hand/phapsu/style_4_color_1.png",
+        "weapons/hand/phapsu/style_4_color_2.png",
+        "weapons/hand/phapsu/style_4_color_3.png",
+        "weapons/hand/phapsu/style_4_color_4.png",
+        "weapons/hand/phapsu/style_4_color_5.png",
+        "weapons/hand/phapsu/style_4_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/54/color_0.png",
+        "weapons/avatar/54/color_1.png",
+        "weapons/avatar/54/color_2.png",
+        "weapons/avatar/54/color_3.png",
+        "weapons/avatar/54/color_4.png",
+        "weapons/avatar/54/color_5.png",
+        "weapons/avatar/54/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -26,
+        "dy": -50
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 14,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 14,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 14,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 14,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": -12,
+          "dy": -6
+        },
+        {
+          "dir": 1,
+          "dx": 3,
+          "dy": -6
+        },
+        {
+          "dir": 2,
+          "dx": 8,
+          "dy": -6
+        },
+        {
+          "dir": 3,
+          "dx": -12,
+          "dy": -6
+        }
+      ]
+    },
+    {
+      "weaponId": "phapsu_5",
+      "classId": 2,
+      "classKey": "phapsu",
+      "name": "Đũa thần kiểu 5",
+      "styleId": 5,
+      "weaponType": 5,
+      "colorFiles": [
+        "weapons/hand/phapsu/style_5_color_0.png",
+        "weapons/hand/phapsu/style_5_color_1.png",
+        "weapons/hand/phapsu/style_5_color_2.png",
+        "weapons/hand/phapsu/style_5_color_3.png",
+        "weapons/hand/phapsu/style_5_color_4.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/55/color_0.png",
+        "weapons/avatar/55/color_1.png",
+        "weapons/avatar/55/color_2.png",
+        "weapons/avatar/55/color_3.png",
+        "weapons/avatar/55/color_4.png",
+        "weapons/avatar/55/color_5.png",
+        "weapons/avatar/55/color_6.png",
+        "weapons/avatar/55/color_7.png",
+        "weapons/avatar/55/color_8.png",
+        "weapons/avatar/55/color_9.png"
+      ],
+      "avatarOffset": {
+        "dx": -28,
+        "dy": -59
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 14,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": -12,
+          "dy": -6
+        },
+        {
+          "dir": 1,
+          "dx": 3,
+          "dy": -6
+        },
+        {
+          "dir": 2,
+          "dx": 8,
+          "dy": -6
+        },
+        {
+          "dir": 3,
+          "dx": -12,
+          "dy": -6
+        }
+      ]
+    },
+    {
+      "weaponId": "phapsu_6",
+      "classId": 2,
+      "classKey": "phapsu",
+      "name": "Đũa thần kiểu 6",
+      "styleId": 6,
+      "weaponType": 5,
+      "colorFiles": [
+        "weapons/hand/phapsu/style_6_color_0.png",
+        "weapons/hand/phapsu/style_6_color_1.png",
+        "weapons/hand/phapsu/style_6_color_2.png",
+        "weapons/hand/phapsu/style_6_color_3.png",
+        "weapons/hand/phapsu/style_6_color_4.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/56/color_0.png",
+        "weapons/avatar/56/color_1.png",
+        "weapons/avatar/56/color_2.png",
+        "weapons/avatar/56/color_3.png",
+        "weapons/avatar/56/color_4.png"
+      ],
+      "avatarOffset": {
+        "dx": -23,
+        "dy": -65
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 14,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 14,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 14,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 14,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": -12,
+          "dy": -6
+        },
+        {
+          "dir": 1,
+          "dx": 3,
+          "dy": -6
+        },
+        {
+          "dir": 2,
+          "dx": 8,
+          "dy": -6
+        },
+        {
+          "dir": 3,
+          "dx": -12,
+          "dy": -6
+        }
+      ]
+    },
+    {
+      "weaponId": "bua_0",
+      "classId": 3,
+      "classKey": "bua",
+      "name": "Rìu kiểu 0",
+      "styleId": 0,
+      "weaponType": 6,
+      "colorFiles": [
+        "weapons/hand/bua/style_0_color_0.png",
+        "weapons/hand/bua/style_0_color_1.png",
+        "weapons/hand/bua/style_0_color_2.png",
+        "weapons/hand/bua/style_0_color_3.png",
+        "weapons/hand/bua/style_0_color_4.png",
+        "weapons/hand/bua/style_0_color_5.png",
+        "weapons/hand/bua/style_0_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/60/color_0.png",
+        "weapons/avatar/60/color_1.png",
+        "weapons/avatar/60/color_2.png",
+        "weapons/avatar/60/color_3.png",
+        "weapons/avatar/60/color_4.png",
+        "weapons/avatar/60/color_5.png",
+        "weapons/avatar/60/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -28,
+        "dy": -31
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 15,
+          "srcW": 24,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 15,
+          "srcW": 24,
+          "srcH": 28,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 38,
+          "srcW": 8,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 9,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -15,
+          "dy": -5
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": -19
+        },
+        {
+          "dir": 3,
+          "dx": -10,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "weaponId": "bua_1",
+      "classId": 3,
+      "classKey": "bua",
+      "name": "Rìu kiểu 1",
+      "styleId": 1,
+      "weaponType": 6,
+      "colorFiles": [
+        "weapons/hand/bua/style_1_color_0.png",
+        "weapons/hand/bua/style_1_color_1.png",
+        "weapons/hand/bua/style_1_color_2.png",
+        "weapons/hand/bua/style_1_color_3.png",
+        "weapons/hand/bua/style_1_color_4.png",
+        "weapons/hand/bua/style_1_color_5.png",
+        "weapons/hand/bua/style_1_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/61/color_0.png",
+        "weapons/avatar/61/color_1.png",
+        "weapons/avatar/61/color_2.png",
+        "weapons/avatar/61/color_3.png",
+        "weapons/avatar/61/color_4.png",
+        "weapons/avatar/61/color_5.png",
+        "weapons/avatar/61/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -27,
+        "dy": -33
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 15,
+          "srcW": 24,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 15,
+          "srcW": 24,
+          "srcH": 28,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 38,
+          "srcW": 8,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 9,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -15,
+          "dy": -5
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": -19
+        },
+        {
+          "dir": 3,
+          "dx": -10,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "weaponId": "bua_2",
+      "classId": 3,
+      "classKey": "bua",
+      "name": "Rìu kiểu 2",
+      "styleId": 2,
+      "weaponType": 6,
+      "colorFiles": [
+        "weapons/hand/bua/style_2_color_0.png",
+        "weapons/hand/bua/style_2_color_1.png",
+        "weapons/hand/bua/style_2_color_2.png",
+        "weapons/hand/bua/style_2_color_3.png",
+        "weapons/hand/bua/style_2_color_4.png",
+        "weapons/hand/bua/style_2_color_5.png",
+        "weapons/hand/bua/style_2_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/62/color_0.png",
+        "weapons/avatar/62/color_1.png",
+        "weapons/avatar/62/color_2.png",
+        "weapons/avatar/62/color_3.png",
+        "weapons/avatar/62/color_4.png",
+        "weapons/avatar/62/color_5.png",
+        "weapons/avatar/62/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -31,
+        "dy": -33
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 15,
+          "srcW": 24,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 15,
+          "srcW": 24,
+          "srcH": 28,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 38,
+          "srcW": 8,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 9,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -15,
+          "dy": -5
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": -19
+        },
+        {
+          "dir": 3,
+          "dx": -10,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "weaponId": "bua_3",
+      "classId": 3,
+      "classKey": "bua",
+      "name": "Rìu kiểu 3",
+      "styleId": 3,
+      "weaponType": 6,
+      "colorFiles": [
+        "weapons/hand/bua/style_3_color_0.png",
+        "weapons/hand/bua/style_3_color_1.png",
+        "weapons/hand/bua/style_3_color_2.png",
+        "weapons/hand/bua/style_3_color_3.png",
+        "weapons/hand/bua/style_3_color_4.png",
+        "weapons/hand/bua/style_3_color_5.png",
+        "weapons/hand/bua/style_3_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/63/color_0.png",
+        "weapons/avatar/63/color_1.png",
+        "weapons/avatar/63/color_2.png",
+        "weapons/avatar/63/color_3.png",
+        "weapons/avatar/63/color_4.png",
+        "weapons/avatar/63/color_5.png",
+        "weapons/avatar/63/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -31,
+        "dy": -33
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 15,
+          "srcW": 24,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 15,
+          "srcW": 24,
+          "srcH": 28,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 38,
+          "srcW": 8,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 9,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -15,
+          "dy": -5
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": -19
+        },
+        {
+          "dir": 3,
+          "dx": -10,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "weaponId": "bua_4",
+      "classId": 3,
+      "classKey": "bua",
+      "name": "Rìu kiểu 4",
+      "styleId": 4,
+      "weaponType": 6,
+      "colorFiles": [
+        "weapons/hand/bua/style_4_color_0.png",
+        "weapons/hand/bua/style_4_color_1.png",
+        "weapons/hand/bua/style_4_color_2.png",
+        "weapons/hand/bua/style_4_color_3.png",
+        "weapons/hand/bua/style_4_color_4.png",
+        "weapons/hand/bua/style_4_color_5.png",
+        "weapons/hand/bua/style_4_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/64/color_0.png",
+        "weapons/avatar/64/color_1.png",
+        "weapons/avatar/64/color_2.png",
+        "weapons/avatar/64/color_3.png",
+        "weapons/avatar/64/color_4.png",
+        "weapons/avatar/64/color_5.png",
+        "weapons/avatar/64/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -31,
+        "dy": -34
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 15,
+          "srcW": 24,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 15,
+          "srcW": 24,
+          "srcH": 28,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 38,
+          "srcW": 8,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 9,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -15,
+          "dy": -5
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": -19
+        },
+        {
+          "dir": 3,
+          "dx": -10,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "weaponId": "bua_5",
+      "classId": 3,
+      "classKey": "bua",
+      "name": "Rìu kiểu 5",
+      "styleId": 5,
+      "weaponType": 6,
+      "colorFiles": [
+        "weapons/hand/bua/style_5_color_0.png",
+        "weapons/hand/bua/style_5_color_1.png",
+        "weapons/hand/bua/style_5_color_2.png",
+        "weapons/hand/bua/style_5_color_3.png",
+        "weapons/hand/bua/style_5_color_4.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/65/color_0.png",
+        "weapons/avatar/65/color_1.png",
+        "weapons/avatar/65/color_2.png",
+        "weapons/avatar/65/color_3.png",
+        "weapons/avatar/65/color_4.png"
+      ],
+      "avatarOffset": {
+        "dx": -44,
+        "dy": -31
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 15,
+          "srcW": 24,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 15,
+          "srcW": 24,
+          "srcH": 28,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 38,
+          "srcW": 8,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 9,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -15,
+          "dy": -5
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": -19
+        },
+        {
+          "dir": 3,
+          "dx": -10,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "weaponId": "bua_6",
+      "classId": 3,
+      "classKey": "bua",
+      "name": "Rìu kiểu 6",
+      "styleId": 6,
+      "weaponType": 6,
+      "colorFiles": [
+        "weapons/hand/bua/style_6_color_0.png",
+        "weapons/hand/bua/style_6_color_1.png",
+        "weapons/hand/bua/style_6_color_2.png",
+        "weapons/hand/bua/style_6_color_3.png",
+        "weapons/hand/bua/style_6_color_4.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/66/color_0.png",
+        "weapons/avatar/66/color_1.png",
+        "weapons/avatar/66/color_2.png",
+        "weapons/avatar/66/color_3.png",
+        "weapons/avatar/66/color_4.png",
+        "weapons/avatar/66/color_5.png",
+        "weapons/avatar/66/color_6.png",
+        "weapons/avatar/66/color_7.png",
+        "weapons/avatar/66/color_8.png",
+        "weapons/avatar/66/color_9.png"
+      ],
+      "avatarOffset": {
+        "dx": -39,
+        "dy": -35
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 16,
+          "srcW": 24,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 16,
+          "srcW": 24,
+          "srcH": 28,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 43,
+          "srcW": 8,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 28,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": 9,
+          "dy": -12
+        },
+        {
+          "dir": 1,
+          "dx": -15,
+          "dy": -5
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": -19
+        },
+        {
+          "dir": 3,
+          "dx": -10,
+          "dy": 0
+        }
+      ]
+    },
+    {
+      "weaponId": "cung_0",
+      "classId": 4,
+      "classKey": "cung",
+      "name": "Cung kiểu 0",
+      "styleId": 0,
+      "weaponType": 7,
+      "colorFiles": [
+        "weapons/hand/cung/style_0_color_0.png",
+        "weapons/hand/cung/style_0_color_1.png",
+        "weapons/hand/cung/style_0_color_2.png",
+        "weapons/hand/cung/style_0_color_3.png",
+        "weapons/hand/cung/style_0_color_4.png",
+        "weapons/hand/cung/style_0_color_5.png",
+        "weapons/hand/cung/style_0_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/70/color_0.png",
+        "weapons/avatar/70/color_1.png",
+        "weapons/avatar/70/color_2.png",
+        "weapons/avatar/70/color_3.png",
+        "weapons/avatar/70/color_4.png",
+        "weapons/avatar/70/color_5.png",
+        "weapons/avatar/70/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -17,
+        "dy": -43
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 14,
+          "srcW": 21,
+          "srcH": 20,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 14,
+          "srcW": 21,
+          "srcH": 20,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 20,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 14,
+          "srcH": 20,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": -14,
+          "dy": -18
+        },
+        {
+          "dir": 1,
+          "dx": -13,
+          "dy": 3
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": 0
+        },
+        {
+          "dir": 3,
+          "dx": -11,
+          "dy": -4
+        }
+      ]
+    },
+    {
+      "weaponId": "cung_1",
+      "classId": 4,
+      "classKey": "cung",
+      "name": "Cung kiểu 1",
+      "styleId": 1,
+      "weaponType": 7,
+      "colorFiles": [
+        "weapons/hand/cung/style_1_color_0.png",
+        "weapons/hand/cung/style_1_color_1.png",
+        "weapons/hand/cung/style_1_color_2.png",
+        "weapons/hand/cung/style_1_color_3.png",
+        "weapons/hand/cung/style_1_color_4.png",
+        "weapons/hand/cung/style_1_color_5.png",
+        "weapons/hand/cung/style_1_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/71/color_0.png",
+        "weapons/avatar/71/color_1.png",
+        "weapons/avatar/71/color_2.png",
+        "weapons/avatar/71/color_3.png",
+        "weapons/avatar/71/color_4.png",
+        "weapons/avatar/71/color_5.png",
+        "weapons/avatar/71/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -17,
+        "dy": -46
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 15,
+          "srcW": 21,
+          "srcH": 20,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 15,
+          "srcW": 21,
+          "srcH": 20,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 20,
+          "flipMode": 2,
+          "dx": -1,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 20,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": -14,
+          "dy": -18
+        },
+        {
+          "dir": 1,
+          "dx": -13,
+          "dy": 3
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": 0
+        },
+        {
+          "dir": 3,
+          "dx": -11,
+          "dy": -4
+        }
+      ]
+    },
+    {
+      "weaponId": "cung_2",
+      "classId": 4,
+      "classKey": "cung",
+      "name": "Cung kiểu 2",
+      "styleId": 2,
+      "weaponType": 7,
+      "colorFiles": [
+        "weapons/hand/cung/style_2_color_0.png",
+        "weapons/hand/cung/style_2_color_1.png",
+        "weapons/hand/cung/style_2_color_2.png",
+        "weapons/hand/cung/style_2_color_3.png",
+        "weapons/hand/cung/style_2_color_4.png",
+        "weapons/hand/cung/style_2_color_5.png",
+        "weapons/hand/cung/style_2_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/72/color_0.png",
+        "weapons/avatar/72/color_1.png",
+        "weapons/avatar/72/color_2.png",
+        "weapons/avatar/72/color_3.png",
+        "weapons/avatar/72/color_4.png",
+        "weapons/avatar/72/color_5.png",
+        "weapons/avatar/72/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -17,
+        "dy": -48
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 15,
+          "srcW": 21,
+          "srcH": 20,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 15,
+          "srcW": 21,
+          "srcH": 20,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 20,
+          "flipMode": 2,
+          "dx": -1,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 20,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": -14,
+          "dy": -18
+        },
+        {
+          "dir": 1,
+          "dx": -13,
+          "dy": 3
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": 0
+        },
+        {
+          "dir": 3,
+          "dx": -11,
+          "dy": -4
+        }
+      ]
+    },
+    {
+      "weaponId": "cung_3",
+      "classId": 4,
+      "classKey": "cung",
+      "name": "Cung kiểu 3",
+      "styleId": 3,
+      "weaponType": 7,
+      "colorFiles": [
+        "weapons/hand/cung/style_3_color_0.png",
+        "weapons/hand/cung/style_3_color_1.png",
+        "weapons/hand/cung/style_3_color_2.png",
+        "weapons/hand/cung/style_3_color_3.png",
+        "weapons/hand/cung/style_3_color_4.png",
+        "weapons/hand/cung/style_3_color_5.png",
+        "weapons/hand/cung/style_3_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/73/color_0.png",
+        "weapons/avatar/73/color_1.png",
+        "weapons/avatar/73/color_2.png",
+        "weapons/avatar/73/color_3.png",
+        "weapons/avatar/73/color_4.png",
+        "weapons/avatar/73/color_5.png",
+        "weapons/avatar/73/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -22,
+        "dy": -54
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 15,
+          "srcW": 21,
+          "srcH": 20,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 15,
+          "srcW": 21,
+          "srcH": 20,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 20,
+          "flipMode": 2,
+          "dx": -1,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 20,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": -14,
+          "dy": -18
+        },
+        {
+          "dir": 1,
+          "dx": -13,
+          "dy": 3
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": 0
+        },
+        {
+          "dir": 3,
+          "dx": -11,
+          "dy": -4
+        }
+      ]
+    },
+    {
+      "weaponId": "cung_4",
+      "classId": 4,
+      "classKey": "cung",
+      "name": "Cung kiểu 4",
+      "styleId": 4,
+      "weaponType": 7,
+      "colorFiles": [
+        "weapons/hand/cung/style_4_color_0.png",
+        "weapons/hand/cung/style_4_color_1.png",
+        "weapons/hand/cung/style_4_color_2.png",
+        "weapons/hand/cung/style_4_color_3.png",
+        "weapons/hand/cung/style_4_color_4.png",
+        "weapons/hand/cung/style_4_color_5.png",
+        "weapons/hand/cung/style_4_color_6.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/74/color_0.png",
+        "weapons/avatar/74/color_1.png",
+        "weapons/avatar/74/color_2.png",
+        "weapons/avatar/74/color_3.png",
+        "weapons/avatar/74/color_4.png",
+        "weapons/avatar/74/color_5.png",
+        "weapons/avatar/74/color_6.png"
+      ],
+      "avatarOffset": {
+        "dx": -23,
+        "dy": -51
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 16,
+          "srcW": 22,
+          "srcH": 20,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 16,
+          "srcW": 22,
+          "srcH": 20,
+          "flipMode": 2,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 16,
+          "srcH": 20,
+          "flipMode": 2,
+          "dx": -1,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 16,
+          "srcH": 20,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": -14,
+          "dy": -18
+        },
+        {
+          "dir": 1,
+          "dx": -13,
+          "dy": 3
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": 0
+        },
+        {
+          "dir": 3,
+          "dx": -11,
+          "dy": -4
+        }
+      ]
+    },
+    {
+      "weaponId": "cung_5",
+      "classId": 4,
+      "classKey": "cung",
+      "name": "Cung kiểu 5",
+      "styleId": 5,
+      "weaponType": 7,
+      "colorFiles": [
+        "weapons/hand/cung/style_5_color_0.png",
+        "weapons/hand/cung/style_5_color_1.png",
+        "weapons/hand/cung/style_5_color_2.png",
+        "weapons/hand/cung/style_5_color_3.png",
+        "weapons/hand/cung/style_5_color_4.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/75/color_0.png",
+        "weapons/avatar/75/color_1.png",
+        "weapons/avatar/75/color_2.png",
+        "weapons/avatar/75/color_3.png",
+        "weapons/avatar/75/color_4.png"
+      ],
+      "avatarOffset": {
+        "dx": -21,
+        "dy": -54
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 19,
+          "srcW": 21,
+          "srcH": 20,
+          "flipMode": 0,
+          "dx": 3,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 19,
+          "srcW": 21,
+          "srcH": 20,
+          "flipMode": 2,
+          "dx": -2,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 20,
+          "flipMode": 2,
+          "dx": 1,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 15,
+          "srcH": 20,
+          "flipMode": 0,
+          "dx": 1,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": -14,
+          "dy": -18
+        },
+        {
+          "dir": 1,
+          "dx": -13,
+          "dy": 3
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": 0
+        },
+        {
+          "dir": 3,
+          "dx": -11,
+          "dy": -4
+        }
+      ]
+    },
+    {
+      "weaponId": "cung_6",
+      "classId": 4,
+      "classKey": "cung",
+      "name": "Cung kiểu 6",
+      "styleId": 6,
+      "weaponType": 7,
+      "colorFiles": [
+        "weapons/hand/cung/style_6_color_0.png",
+        "weapons/hand/cung/style_6_color_1.png",
+        "weapons/hand/cung/style_6_color_2.png",
+        "weapons/hand/cung/style_6_color_3.png",
+        "weapons/hand/cung/style_6_color_4.png"
+      ],
+      "avatarFiles": [
+        "weapons/avatar/76/color_0.png",
+        "weapons/avatar/76/color_1.png",
+        "weapons/avatar/76/color_2.png",
+        "weapons/avatar/76/color_3.png",
+        "weapons/avatar/76/color_4.png",
+        "weapons/avatar/76/color_5.png",
+        "weapons/avatar/76/color_6.png",
+        "weapons/avatar/76/color_7.png",
+        "weapons/avatar/76/color_8.png",
+        "weapons/avatar/76/color_9.png"
+      ],
+      "avatarOffset": {
+        "dx": -23,
+        "dy": -54
+      },
+      "offsetsPerDir": [
+        {
+          "dir": 0,
+          "srcX": 21,
+          "srcW": 26,
+          "srcH": 20,
+          "flipMode": 0,
+          "dx": 0,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 1,
+          "srcX": 21,
+          "srcW": 26,
+          "srcH": 20,
+          "flipMode": 2,
+          "dx": -2,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 2,
+          "srcX": 0,
+          "srcW": 20,
+          "srcH": 20,
+          "flipMode": 2,
+          "dx": -2,
+          "dy": 0,
+          "fixY": 0
+        },
+        {
+          "dir": 3,
+          "srcX": 0,
+          "srcW": 20,
+          "srcH": 20,
+          "flipMode": 0,
+          "dx": -2,
+          "dy": 0,
+          "fixY": 0
+        }
+      ],
+      "enhancePointPerDir": [
+        {
+          "dir": 0,
+          "dx": -14,
+          "dy": -18
+        },
+        {
+          "dir": 1,
+          "dx": -13,
+          "dy": 3
+        },
+        {
+          "dir": 2,
+          "dx": 7,
+          "dy": 0
+        },
+        {
+          "dir": 3,
+          "dx": -11,
+          "dy": -4
+        }
+      ]
+    }
+  ]
+}

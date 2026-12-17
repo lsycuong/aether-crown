@@ -1,0 +1,89 @@
+{
+  "id": "202",
+  "format": "DataSkillEff",
+  "imageFile": "skills/effects/d_effect/202.png",
+  "imageWidth": 118,
+  "imageHeight": 130,
+  "smallImages": [
+    {
+      "id": 0,
+      "x": 0,
+      "y": 99,
+      "w": 117,
+      "h": 31
+    },
+    {
+      "id": 1,
+      "x": 0,
+      "y": 34,
+      "w": 118,
+      "h": 33
+    },
+    {
+      "id": 2,
+      "x": 0,
+      "y": 0,
+      "w": 116,
+      "h": 34
+    },
+    {
+      "id": 3,
+      "x": 0,
+      "y": 67,
+      "w": 115,
+      "h": 32
+    }
+  ],
+  "frames": [
+    [
+      {
+        "dx": -59,
+        "dy": -70,
+        "smallId": 0,
+        "flip": 0,
+        "onTop": 0
+      }
+    ],
+    [
+      {
+        "dx": -57,
+        "dy": -72,
+        "smallId": 1,
+        "flip": 0,
+        "onTop": 0
+      }
+    ],
+    [
+      {
+        "dx": -57,
+        "dy": -73,
+        "smallId": 2,
+        "flip": 0,
+        "onTop": 0
+      }
+    ],
+    [
+      {
+        "dx": -56,
+        "dy": -71,
+        "smallId": 3,
+        "flip": 0,
+        "onTop": 0
+      }
+    ],
+    [
+      {
+        "dx": -57,
+        "dy": -73,
+        "smallId": 2,
+        "flip": 0,
+        "onTop": 0
+      }
+    ]
+  ],
+  "sequence": [
+    0
+  ],
+  "indexStartSkill": 0,
+  "frameChar": []
+}

@@ -1,0 +1,15 @@
+{
+  "tilesetId": 6,
+  "tileSize": 24,
+  "walkableMaxExclusive": 32,
+  "waterMinInclusive": 30,
+  "animWaterMinInclusive": 30,
+  "animWaterMaxExclusive": 32,
+  "waterfalls": [],
+  "rawBytes": [
+    30,
+    32
+  ],
+  "tilesetFile": "tile6.png",
+  "waterTilesetFile": "tilewater6.png"
+}

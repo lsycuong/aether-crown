@@ -1,0 +1,40 @@
+﻿{
+    "charParts":  {
+                      "rows":  5,
+                      "cols":  10,
+                      "directions":  [
+                                         "N",
+                                         "NE",
+                                         "E",
+                                         "SE",
+                                         "S"
+                                     ],
+                      "file":  "char_parts_atlas.png",
+                      "cellSize":  32
+                  },
+    "weaponsTools":  {
+                         "rows":  4,
+                         "cols":  4,
+                         "file":  "weapons_tools_atlas.png",
+                         "cellSize":  24
+                     },
+    "vehicleParts":  {
+                         "rows":  5,
+                         "cols":  4,
+                         "directions":  [
+                                            "N",
+                                            "NE",
+                                            "E",
+                                            "SE",
+                                            "S"
+                                        ],
+                         "file":  "vehicle_parts_atlas.png",
+                         "cellSize":  48
+                     },
+    "dynamicFx":  {
+                      "rows":  4,
+                      "cols":  4,
+                      "file":  "dynamic_fx_atlas.png",
+                      "cellSize":  32
+                  }
+}

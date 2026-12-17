@@ -1,0 +1,13 @@
+{
+  "totalNpcs": 86,
+  "npcSourceFiles": 180,
+  "npcSpriteCount": 50,
+  "npcIconCount": 42,
+  "missingNpcImgIds": [
+    50,
+    51,
+    52,
+    53,
+    54
+  ]
+}

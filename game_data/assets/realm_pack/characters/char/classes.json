@@ -1,0 +1,731 @@
+{
+  "classes": [
+    {
+      "id": 0,
+      "key": "kiem",
+      "name": "Kiếm Khách",
+      "weaponName": "Kiếm",
+      "region": "Miền Bắc",
+      "element": "Kim",
+      "weaponType": 3,
+      "defaultWeaponStyle": 0,
+      "defaultMale": {
+        "headId": 2,
+        "bodyId": 2,
+        "legId": 2
+      },
+      "defaultFemale": {
+        "headId": 3,
+        "bodyId": 3,
+        "legId": 3
+      },
+      "skillSplashTypes": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "splashOffset": [
+        {
+          "dx": -2,
+          "dy": -30
+        },
+        {
+          "dx": 2,
+          "dy": -30
+        },
+        {
+          "dx": 20,
+          "dy": -30
+        },
+        {
+          "dx": -20,
+          "dy": -30
+        }
+      ],
+      "attackTickCount": 8,
+      "attackSteps": [
+        {
+          "tick": 0,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 1,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 2,
+          "charFrame": 4,
+          "weaponFrame": 5
+        },
+        {
+          "tick": 3,
+          "charFrame": 4,
+          "weaponFrame": 5
+        },
+        {
+          "tick": 4,
+          "charFrame": 5,
+          "weaponFrame": 6
+        },
+        {
+          "tick": 5,
+          "charFrame": 5,
+          "weaponFrame": 6
+        },
+        {
+          "tick": 6,
+          "charFrame": 5,
+          "weaponFrame": 7
+        },
+        {
+          "tick": 7,
+          "charFrame": 5,
+          "weaponFrame": 7
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "key": "daidao",
+      "name": "Chiến Binh",
+      "weaponName": "Đại Đao",
+      "region": "Miền Bắc",
+      "element": "Hỏa",
+      "weaponType": 4,
+      "defaultWeaponStyle": 0,
+      "defaultMale": {
+        "headId": 2,
+        "bodyId": 2,
+        "legId": 2
+      },
+      "defaultFemale": {
+        "headId": 3,
+        "bodyId": 3,
+        "legId": 3
+      },
+      "skillSplashTypes": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "splashOffset": [
+        {
+          "dx": -2,
+          "dy": -30
+        },
+        {
+          "dx": 2,
+          "dy": -30
+        },
+        {
+          "dx": -16,
+          "dy": -20
+        },
+        {
+          "dx": 16,
+          "dy": -20
+        }
+      ],
+      "attackTickCount": 16,
+      "attackSteps": [
+        {
+          "tick": 0,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 1,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 2,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 3,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 4,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 5,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 6,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 7,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 8,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 9,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 10,
+          "charFrame": 4,
+          "weaponFrame": 5
+        },
+        {
+          "tick": 11,
+          "charFrame": 4,
+          "weaponFrame": 5
+        },
+        {
+          "tick": 12,
+          "charFrame": 5,
+          "weaponFrame": 6
+        },
+        {
+          "tick": 13,
+          "charFrame": 5,
+          "weaponFrame": 6
+        },
+        {
+          "tick": 14,
+          "charFrame": 5,
+          "weaponFrame": 7
+        },
+        {
+          "tick": 15,
+          "charFrame": 5,
+          "weaponFrame": 7
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "key": "phapsu",
+      "name": "Pháp Sư",
+      "weaponName": "Đũa thần",
+      "region": "Miền Nam",
+      "element": "Thủy",
+      "weaponType": 5,
+      "defaultWeaponStyle": 0,
+      "defaultMale": {
+        "headId": 2,
+        "bodyId": 2,
+        "legId": 2
+      },
+      "defaultFemale": {
+        "headId": 3,
+        "bodyId": 3,
+        "legId": 3
+      },
+      "skillSplashTypes": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "splashOffset": [
+        {
+          "dx": -2,
+          "dy": -10
+        },
+        {
+          "dx": 2,
+          "dy": -30
+        },
+        {
+          "dx": -8,
+          "dy": -10
+        },
+        {
+          "dx": 8,
+          "dy": -10
+        }
+      ],
+      "attackTickCount": 8,
+      "attackSteps": [
+        {
+          "tick": 0,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 1,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 2,
+          "charFrame": 4,
+          "weaponFrame": 5
+        },
+        {
+          "tick": 3,
+          "charFrame": 4,
+          "weaponFrame": 5
+        },
+        {
+          "tick": 4,
+          "charFrame": 5,
+          "weaponFrame": 6
+        },
+        {
+          "tick": 5,
+          "charFrame": 5,
+          "weaponFrame": 6
+        },
+        {
+          "tick": 6,
+          "charFrame": 5,
+          "weaponFrame": 7
+        },
+        {
+          "tick": 7,
+          "charFrame": 5,
+          "weaponFrame": 7
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "key": "bua",
+      "name": "Đấu Sĩ",
+      "weaponName": "Rìu",
+      "region": "Miền Nam",
+      "element": "Thổ",
+      "weaponType": 6,
+      "defaultWeaponStyle": 0,
+      "defaultMale": {
+        "headId": 2,
+        "bodyId": 2,
+        "legId": 2
+      },
+      "defaultFemale": {
+        "headId": 3,
+        "bodyId": 3,
+        "legId": 3
+      },
+      "skillSplashTypes": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "splashOffset": [
+        {
+          "dx": -10,
+          "dy": -30
+        },
+        {
+          "dx": 10,
+          "dy": -26
+        },
+        {
+          "dx": 10,
+          "dy": -30
+        },
+        {
+          "dx": -10,
+          "dy": -30
+        }
+      ],
+      "attackTickCount": 20,
+      "attackSteps": [
+        {
+          "tick": 0,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 1,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 2,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 3,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 4,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 5,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 6,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 7,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 8,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 9,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 10,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 11,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 12,
+          "charFrame": 4,
+          "weaponFrame": 5
+        },
+        {
+          "tick": 13,
+          "charFrame": 4,
+          "weaponFrame": 5
+        },
+        {
+          "tick": 14,
+          "charFrame": 5,
+          "weaponFrame": 6
+        },
+        {
+          "tick": 15,
+          "charFrame": 5,
+          "weaponFrame": 6
+        },
+        {
+          "tick": 16,
+          "charFrame": 5,
+          "weaponFrame": 7
+        },
+        {
+          "tick": 17,
+          "charFrame": 5,
+          "weaponFrame": 7
+        },
+        {
+          "tick": 18,
+          "charFrame": 5,
+          "weaponFrame": 7
+        },
+        {
+          "tick": 19,
+          "charFrame": 5,
+          "weaponFrame": 7
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "key": "cung",
+      "name": "Cung Thủ",
+      "weaponName": "Cung",
+      "region": "Miền Bắc",
+      "element": "Mộc",
+      "weaponType": 7,
+      "defaultWeaponStyle": 0,
+      "defaultMale": {
+        "headId": 2,
+        "bodyId": 2,
+        "legId": 2
+      },
+      "defaultFemale": {
+        "headId": 3,
+        "bodyId": 3,
+        "legId": 3
+      },
+      "skillSplashTypes": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "splashOffset": [
+        {
+          "dx": -2,
+          "dy": -2
+        },
+        {
+          "dx": 2,
+          "dy": -28
+        },
+        {
+          "dx": -14,
+          "dy": -10
+        },
+        {
+          "dx": 14,
+          "dy": -10
+        }
+      ],
+      "attackTickCount": 8,
+      "attackSteps": [
+        {
+          "tick": 0,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 1,
+          "charFrame": 4,
+          "weaponFrame": 4
+        },
+        {
+          "tick": 2,
+          "charFrame": 4,
+          "weaponFrame": 5
+        },
+        {
+          "tick": 3,
+          "charFrame": 4,
+          "weaponFrame": 5
+        },
+        {
+          "tick": 4,
+          "charFrame": 5,
+          "weaponFrame": 6
+        },
+        {
+          "tick": 5,
+          "charFrame": 5,
+          "weaponFrame": 6
+        },
+        {
+          "tick": 6,
+          "charFrame": 5,
+          "weaponFrame": 7
+        },
+        {
+          "tick": 7,
+          "charFrame": 5,
+          "weaponFrame": 7
+        }
+      ]
+    }
+  ],
+  "orderPaint": {
+    "normal": [
+      [
+        5,
+        4,
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        4,
+        2,
+        3,
+        5
+      ],
+      [
+        4,
+        5,
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "raised": [
+      [
+        4,
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        1,
+        4,
+        2,
+        3,
+        5
+      ],
+      [
+        4,
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      [
+        4,
+        0,
+        1,
+        2,
+        3,
+        5
+      ]
+    ]
+  },
+  "standFrames": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "runFramesWalk": [
+    2,
+    2,
+    2,
+    0,
+    0,
+    3,
+    3,
+    3,
+    0,
+    0
+  ],
+  "runFramesRide": [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    3,
+    3,
+    3,
+    0,
+    0,
+    0
+  ],
+  "partOfFrame": [
+    [
+      0,
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      0,
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "lightFrames": [
+    0,
+    1,
+    2,
+    3,
+    2,
+    1
+  ],
+  "enhanceLightFile": "weapons/enhance_light.png",
+  "shadowFile": "char/effects/shadow.png",
+  "dieFile": "char/effects/die.png",
+  "eyeFile": "char/effects/eye.png",
+  "mountBootLeftFile": "char/effects/ch0.png",
+  "mountBootRightFile": "char/effects/ch1.png"
+}
